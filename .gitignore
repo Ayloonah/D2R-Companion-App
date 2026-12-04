@@ -1,3 +1,4 @@
 Game_Data/
 test.py
 __pycache__/
+.venv/
