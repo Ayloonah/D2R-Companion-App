@@ -1,0 +1,28 @@
+Harlequin Crest Shako 141 def
+Nagelring Ring 75 ar 30 mf
+Goldwrap Battle Belt 92 def 60% def 80% gold
+Chaos Touch Ring 20 str 40 life 11 cr 11 lr 41 fr 41 pr 15 mf
+Emerald Small Charm of Good Luck 11 pr 7 mf
+Ruby Small Charm of Good Luck 11 fr 7 mf
+Fortuitous Ring of Fortune 40 mf
+Snowclash Battle Belt 170% def
+Chains of Honor Sacred Armor 2295 def ebug
+Crown of Ages Corona +150 def 30@ 15% dr
+Obsession Archon Staff 3 cold mastery 3 blizzard 3 energy shield 25% life 30% mana reg 70@ eth
+Garnet Skull Cap of the Mammoth 11 def 40 life 30 fr
+Fortuitous Ring of the Apprentice 10 fcr 15 mf
+Small Charm of Balance 5 fhr
+Gemmed Mask 27 def
+Tal Rasha's Guardianship Lacquered Plate 941 def
+Garnet Heavy Gloves of Fortune 6 def 30 fr 25 mf
+Russet Ring of the Apprentice 10 fcr 20 fr
+War Traveler Battle Boots 190% def 10 thorns 50 mf
+Immortal King's Detail War Belt
+Manald Heal Ring 7 ml 8 repl
+Death Horn Diadem 60 def 2 sorc 20 fcr 30 str 60 life 20@
+Ruby Yew Wand of Lower Resistance 40 fr 82 charges
+Memory Battle Staff 3 energy shield
+Glacial Amulet of Luck 3 cold sk 35 mf
+Cold Rupture Grand Charm -70 cr
+Glacial Clasped Orb of the Magus 3 cold sk 20 fcr 3 cold mastery 3 blizzard 3 glacial spike 60 life
+Aldur's Advance Battle Boots 47 def 50 fr

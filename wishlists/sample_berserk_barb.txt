@@ -1,0 +1,32 @@
+Entropy Locket Amulet 10 fcr 15% mana 40 lr 12 mdr
+Horazon's Hold Demonhide Gloves 35 def 150 ar 15 dex 40 life
+Horazon's Legacy Mirrored Boots 68 def 15 str 15 dex 30% mdr
+War Traveler Battle Boots 190% def 10 thorns 50 mf
+Highlord's Wrath Amulet
+Entropy Locket Amulet 10 fcr 15% mana 40 lr 12 mdr
+Highlord's Wrath Amulet
+Wizardspike Bone Knife
+Horazon's Legacy Mirrored Boots 68 def 15 str 15 dex 30% mdr
+War Traveler Battle Boots 190% def 10 thorns 50 mf
+Horazon's Hold Demonhide Gloves 35 def 150 ar 15 dex 40 life
+War Traveler Battle Boots 190% def 10 thorns 50 mf
+Skull Claw Vampirebone Gloves 65 def 20 ias 3 ll 10% cb 15 str 15 dex 20 life 30 fr
+Void Legend Spike 3 abyss 12 stats
+Arreat's Face Slayer Guard 6 ll 200% def
+Entropy Locket Amulet 10 fcr 15% mana 40 lr 12 mdr
+Metalgrid Amulet 450 ar +350 def 35@
+Seraph's Hymn Amulet 2 def auras
+Highlord's Wrath Amulet
+Atma's Scarab Amulet
+Laying of Hands Bramble Mitts 87 def
+Guillaume's Face Winged Helm
+Eternity Berserker Axe 405% ed eth
+Enigma Mage Plate 15% def +775 def
+Harlequin Crest Shako 141 def
+Chance Guards Chain Gloves 30% def 40 mf
+Grief Phase Blade 40 ias 15% ed 400 dmg 25% psn pierce 15 laek
+Viper Talisman Amulet 2 barb 10 fcr 20 dex 20@ 35 mf
+Hellfire Torch Large Charm barb 20/20
+Annihilus Small Charm 20/20/10
+Lava Gout Battle Gauntlets 200% def
+Bitter Finger Vampirebone Gloves 65 def 20 ias 3 ll 10% cb 15 str 20 life 30 cr 25 mf

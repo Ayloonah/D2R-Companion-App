@@ -1,0 +1,36 @@
+Ancients' Pledge Large Shield 21 def
+Moser's Blessed Circle Round Shield 220% def
+Rhyme Bone Shield 30 def
+Moser's Blessed Circle Round Shield 220% def
+Tarnhelm Skull Cap 11 def 50 mf
+Peasant Crown War Hat 12 repl
+Trang-Oul's Guise Bone Visage 257 def +100 def
+Trang-Oul's Scales Chaos Armor
+Stealth Hard Leather Armor 24 def
+Goldwrap Battle Belt 92 def 60% def 80% gold
+Fetish Trophy 52 def 25-50 psn dmg 2 poison nova 2 os
+Nagelring Ring 75 ar 25 mf
+Plague Crystal Sword 17 aura 2 skills 320% ed
+Ruby Grand Charm 30 fr
+Shimmering Grand Charm of Balance 12 fhr 15@
+Shimmering Grand Charm 15@
+Wormskull Bone Helm 36 def
+Sapphire Small Charm 10 cr
+Arachnid Mesh Spiderweb Sash 120% def
+Venomous Demon Head 20 def 3 p&b 25-50 psn dmg 3 revive 3 poison nova 3 lower resist
+Harmony Hunter's Bow 275% ed 6 valkyrie
+The Stone of Jordan Ring
+Emerald Small Charm 10 pr
+Emerald Small Charm of Good Luck 11 pr 7 mf
+Emerald Small Charm of Vita 20 life 11 pr
+Darkforce Spawn Bloodlord Skull 3 nec summ 3 p&b 3 curses 180% def
+Spirit Monarch 148 def 35 fcr 112 mana 8 magic abs
+Ruby Small Charm of Good Luck 11 fr 7 mf
+Small Charm of Good Luck 7 mf
+Mania Colossus Voulge 200% ed eth
+Hysteria Mage Plate 261 def
+Shimmering Small Charm of Good Luck 5@ 7 mf
+Shimmering Small Charm of Good Luck 5@ 7 mf
+Shimmering Small Charm of Good Luck 5@ 7 mf
+Shimmering Small Charm of Balance 5 fhr 5@
+Shimmering Small Charm of Balance 5 fhr 5@

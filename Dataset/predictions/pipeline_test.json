@@ -1,0 +1,8887 @@
+{
+ "0002_neg_settings.png": {
+  "split": "test",
+  "seconds": 0.4980536000803113,
+  "tooltips": [
+   {
+    "name": null,
+    "base": null,
+    "bbox": [
+     734,
+     305,
+     938,
+     896
+    ],
+    "name_bbox": [
+     734,
+     305,
+     938,
+     896
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DSPLAY",
+      "bbox": [
+       761,
+       327,
+       887,
+       355
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DISPLAY MEDE",
+      "bbox": [
+       760,
+       392,
+       906,
+       412
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "RESELUTIEN",
+      "bbox": [
+       760,
+       452,
+       880,
+       472
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "NVIDIA DLSS",
+      "bbox": [
+       759,
+       509,
+       905,
+       533
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "RESELUTIGN SCALE",
+      "bbox": [
+       759,
+       569,
+       949,
+       593
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHARPENING",
+      "bbox": [
+       759,
+       629,
+       883,
+       653
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "BRIGHTNESS",
+      "bbox": [
+       759,
+       692,
+       875,
+       712
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SCREEN SPACE",
+      "bbox": [
+       759,
+       749,
+       901,
+       773
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "VERTICAL SYNC",
+      "bbox": [
+       761,
+       809,
+       917,
+       833
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "FRAMERATE CAP",
+      "bbox": [
+       760,
+       872,
+       922,
+       892
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "DSPLAY",
+      "DIsPLAY MedE",
+      "REseLUTIeN",
+      "NVIDIA DLSS",
+      "RESeLUTIGN ScALE",
+      "SHARPENING",
+      "BRIGHTNESS",
+      "ScREEN SPACE",
+      "VERTICAL SYNc",
+      "FRAMERATE CAP"
+     ],
+     "cleaned lines": [
+      "DSPLAY",
+      "DISPLAY MEDE",
+      "RESELUTIEN",
+      "NVIDIA DLSS",
+      "RESELUTIGN SCALE",
+      "SHARPENING",
+      "BRIGHTNESS",
+      "SCREEN SPACE",
+      "VERTICAL SYNC",
+      "FRAMERATE CAP"
+     ]
+    },
+    "rejected": true
+   }
+  ]
+ },
+ "0005_unique_charm_inventory.png": {
+  "split": "test",
+  "seconds": 0.5703525999560952,
+  "tooltips": [
+   {
+    "name": "Hellfire Torch",
+    "base": "Large Charm",
+    "bbox": [
+     1392,
+     470,
+     2205,
+     850
+    ],
+    "name_bbox": [
+     1681,
+     481,
+     1916,
+     512
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "KEEP IN INVENTE RY TE GAINBENUS",
+      "bbox": [
+       1536,
+       545,
+       2061,
+       575
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUMRED LEVEL: 75",
+      "bbox": [
+       1650,
+       577,
+       1948,
+       609
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "5% CHANCE TE CAST LEVEL 10 FIRESTO RM 0 N STRIKING",
+      "bbox": [
+       1402,
+       609,
+       2196,
+       640
+      ]
+     },
+     {
+      "template": "%+d to Sorceress Skill Levels",
+      "values": [
+       "+3"
+      ],
+      "text": "+3 TO SO RCERESS SKILL LEVELS",
+      "bbox": [
+       1576,
+       640,
+       2024,
+       672
+      ]
+     },
+     {
+      "template": "%+d to all Attributes",
+      "values": [
+       "+14"
+      ],
+      "text": "+14 TO ALL ATTRIBUTES",
+      "bbox": [
+       1628,
+       673,
+       1970,
+       702
+      ]
+     },
+     {
+      "template": "All Resistances %+d",
+      "values": [
+       "+16"
+      ],
+      "text": "ALL RESISTANCES +16",
+      "bbox": [
+       1647,
+       705,
+       1952,
+       736
+      ]
+     },
+     {
+      "template": "%+d to Light Radius",
+      "values": [
+       "+8"
+      ],
+      "text": "+8 TE LIGHT RADIUS",
+      "bbox": [
+       1652,
+       737,
+       1947,
+       764
+      ]
+     },
+     {
+      "template": "Level %d %s (%d/%d Charges)",
+      "values": [
+       "30",
+       "HYDRA",
+       "10",
+       "10"
+      ],
+      "text": "LEVEL 30 HYDRA (10/10 CHARGES)",
+      "bbox": [
+       1544,
+       767,
+       2052,
+       800
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + LEFT CLICK TO DR D P",
+      "bbox": [
+       1594,
+       814,
+       2005,
+       845
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "HeLLFIRE Te RcH",
+      "LARGE CHARM",
+      "KEEP IN INVENTe RY Te GAINBeNUs",
+      "REQUmRED LEvEL: 75",
+      "5 % CHANCE Te CAST LEVEL I0 FIRESTO RM 0 N STRIKING",
+      "+3 T0 S0 RCERESS SKILL LEVELS",
+      "+14 T0 ALL ATTRIBUTES",
+      "ALL ReSISTANCES + 16",
+      "+8 Te LIGHT RADIUS",
+      "LEvEL 30 HYDRA (10/10 CHARGES)",
+      "CTRL + Left CLICK T0 DR d P"
+     ],
+     "cleaned lines": [
+      "HELLFIRE TE RCH",
+      "LARGE CHARM",
+      "KEEP IN INVENTE RY TE GAINBENUS",
+      "REQUMRED LEVEL: 75",
+      "5% CHANCE TE CAST LEVEL 10 FIRESTO RM 0 N STRIKING",
+      "+3 TO SO RCERESS SKILL LEVELS",
+      "+14 TO ALL ATTRIBUTES",
+      "ALL RESISTANCES +16",
+      "+8 TE LIGHT RADIUS",
+      "LEVEL 30 HYDRA (10/10 CHARGES)",
+      "CTRL + LEFT CLICK TO DR D P"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0010_neg_npc.png": {
+  "split": "test",
+  "seconds": 0.04897910007275641,
+  "tooltips": []
+ },
+ "0011_rune_stash.png": {
+  "split": "test",
+  "seconds": 0.5477014998905361,
+  "tooltips": [
+   {
+    "name": "Eth Rune",
+    "base": null,
+    "bbox": [
+     158,
+     416,
+     1392,
+     796
+    ],
+    "name_bbox": [
+     704,
+     426,
+     850,
+     452
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "CAN BE INSERTED INTO SECKETED ITEMS",
+      "bbox": [
+       486,
+       456,
+       1072,
+       488
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "WEAPO NS: 25% TARGET DEFENSE",
+      "bbox": [
+       536,
+       520,
+       1022,
+       552
+      ]
+     },
+     {
+      "template": "Regenerate Mana %d%%",
+      "values": [
+       "15"
+      ],
+      "text": "ARMER: REGENERATE MANA 15%",
+      "bbox": [
+       544,
+       551,
+       1012,
+       580
+      ]
+     },
+     {
+      "template": "Regenerate Mana %d%%",
+      "values": [
+       "15"
+      ],
+      "text": "HILMS: REGENERATE MANA 15%",
+      "bbox": [
+       548,
+       584,
+       1007,
+       616
+      ]
+     },
+     {
+      "template": "Regenerate Mana %d%%",
+      "values": [
+       "15"
+      ],
+      "text": "SHELDS: REGENERATE MANA 15%",
+      "bbox": [
+       538,
+       616,
+       1016,
+       646
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED LEVEL: 15",
+      "bbox": [
+       631,
+       678,
+       925,
+       714
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + SAIFT + LEFT CLICK TE MEVE TE HE RADRIC CUBE (RIGHT CLICK TE ME VE 3 )",
+      "bbox": [
+       168,
+       726,
+       1384,
+       756
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + LEFT CLICK TE MEVE TE INVENTE RY (RIGHT CLICK TE MEVE 3 )",
+      "bbox": [
+       262,
+       756,
+       1290,
+       790
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "Eth RUNE",
+      "CAN BE INSERTED INTO SecKETED ITEms",
+      "WEAPO Ns: 2 5 % TARGET DEFENSE",
+      "ARMeR: REGENERATE MANA I 5 %",
+      "HiLms: REGENERATE MANA 1 5 %",
+      "SHELDS: REGENERATE MANA I5 %",
+      "REQUIRED LeVEL: I5",
+      "CTRL + SAIFT + Left CLICK Te Meve Te He RADRIC CUBE (RiGHt CLICK Te Me ve 3 )",
+      "CTRL + Left CLICK Te meVE Te INVENTe RY (RIGHT CLICK Te Meve 3 )"
+     ],
+     "cleaned lines": [
+      "ETH RUNE",
+      "CAN BE INSERTED INTO SECKETED ITEMS",
+      "WEAPO NS: 25% TARGET DEFENSE",
+      "ARMER: REGENERATE MANA 15%",
+      "HILMS: REGENERATE MANA 15%",
+      "SHELDS: REGENERATE MANA 15%",
+      "REQUIRED LEVEL: 15",
+      "CTRL + SAIFT + LEFT CLICK TE MEVE TE HE RADRIC CUBE (RIGHT CLICK TE ME VE 3 )",
+      "CTRL + LEFT CLICK TE MEVE TE INVENTE RY (RIGHT CLICK TE MEVE 3 )"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0014_crafted_ring_equipped.png": {
+  "split": "test",
+  "seconds": 0.28967540012672544,
+  "tooltips": [
+   {
+    "name": "Chaos Eye",
+    "base": "Ring",
+    "bbox": [
+     1652,
+     354,
+     2040,
+     657
+    ],
+    "name_bbox": [
+     1753,
+     367,
+     1910,
+     393
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 50",
+      "bbox": [
+       1686,
+       430,
+       1978,
+       460
+      ]
+     },
+     {
+      "template": "%+d%% Faster Cast Rate",
+      "values": [
+       "+10"
+      ],
+      "text": "+10% FASTE R CAST RATE",
+      "bbox": [
+       1652,
+       462,
+       2012,
+       490
+      ]
+     },
+     {
+      "template": "%+d to Attack Rating",
+      "values": [
+       "+45"
+      ],
+      "text": "+45 TO ATTACK RATING",
+      "bbox": [
+       1661,
+       493,
+       2004,
+       521
+      ]
+     },
+     {
+      "template": "%+d to Energy",
+      "values": [
+       "+2"
+      ],
+      "text": "+2 TW ENERGY",
+      "bbox": [
+       1730,
+       525,
+       1936,
+       554
+      ]
+     },
+     {
+      "template": "%+d to Mana",
+      "values": [
+       "+84"
+      ],
+      "text": "+84 TE MANA",
+      "bbox": [
+       1732,
+       558,
+       1934,
+       585
+      ]
+     },
+     {
+      "template": "Regenerate Mana %d%%",
+      "values": [
+       "8"
+      ],
+      "text": "REGENERATE MANA 8%",
+      "bbox": [
+       1666,
+       589,
+       2000,
+       620
+      ]
+     },
+     {
+      "template": "Fire Resist %+d%%",
+      "values": [
+       "+12"
+      ],
+      "text": "FIRE RESIST +12%",
+      "bbox": [
+       1704,
+       621,
+       1960,
+       651
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "CHAes EYe",
+      "RING",
+      "REQURED LEVEL: 5 0",
+      "+I0 % FASTE R CAST RATE",
+      "+45 T0 ATTAcK RATING",
+      "+2 TW ENERGY",
+      "+84 Te MANA",
+      "REGENERATE MANA 8 %",
+      "FIRE RESIST + 12%"
+     ],
+     "cleaned lines": [
+      "CHAES EYE",
+      "RING",
+      "REQURED LEVEL: 50",
+      "+10% FASTE R CAST RATE",
+      "+45 TO ATTACK RATING",
+      "+2 TW ENERGY",
+      "+84 TE MANA",
+      "REGENERATE MANA 8%",
+      "FIRE RESIST +12%"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0018_normal_weapon_inventory.png": {
+  "split": "test",
+  "seconds": 0.3728087998460978,
+  "tooltips": [
+   {
+    "name": "Long Battle Bow",
+    "base": "Long Battle Bow",
+    "bbox": [
+     1606,
+     450,
+     2157,
+     733
+    ],
+    "name_bbox": [
+     1752,
+     459,
+     2014,
+     489
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "TWE-HAND DAMAGE: 3 TE 18",
+      "bbox": [
+       1670,
+       491,
+       2094,
+       519
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED DEXTERITY: 50",
+      "bbox": [
+       1695,
+       523,
+       2068,
+       555
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED STRENGTH: 40",
+      "bbox": [
+       1702,
+       555,
+       2064,
+       587
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "BE W CLASS NE RMAL ATTACK SPEED",
+      "bbox": [
+       1616,
+       587,
+       2148,
+       616
+      ]
+     },
+     {
+      "template": "Socketed (%d)",
+      "values": [],
+      "text": "SECKETED (I )",
+      "bbox": [
+       1784,
+       619,
+       1980,
+       649
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + LEFT CLICK TE DRE P",
+      "bbox": [
+       1678,
+       664,
+       2088,
+       694
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HE LD SAIFT TE CE MPARE",
+      "bbox": [
+       1700,
+       696,
+       2062,
+       727
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "Le N G BATTLE Bow",
+      "Twe-HAND DAMAGE: 3 Te 1 8",
+      "REQUIRED DExTERITY: 50",
+      "REQUIRED STRENGTH: 40",
+      "Be W CLAsS Ne RMAL ATTAck SPEED",
+      "SecKETED (I )",
+      "CTRL + Left CLICK Te DRe P",
+      "He LD SAIFT Te Ce mPARE"
+     ],
+     "cleaned lines": [
+      "LE N G BATTLE BOW",
+      "TWE-HAND DAMAGE: 3 TE 18",
+      "REQUIRED DEXTERITY: 50",
+      "REQUIRED STRENGTH: 40",
+      "BE W CLASS NE RMAL ATTACK SPEED",
+      "SECKETED (I )",
+      "CTRL + LEFT CLICK TE DRE P",
+      "HE LD SAIFT TE CE MPARE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0022_gem_cube.png": {
+  "split": "test",
+  "seconds": 0.45091550005599856,
+  "tooltips": [
+   {
+    "name": "Sapphire",
+    "base": null,
+    "bbox": [
+     313,
+     140,
+     920,
+     514
+    ],
+    "name_bbox": [
+     552,
+     177,
+     682,
+     203
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "CAN BE INSERTED INTO SECKETED ITEMS",
+      "bbox": [
+       326,
+       208,
+       910,
+       239
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "WEAPONS: ADDS 4 - 7 CE LD DAMAGE",
+      "bbox": [
+       366,
+       272,
+       870,
+       300
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "ARMER: +24 TE MIIANA",
+      "bbox": [
+       456,
+       306,
+       780,
+       332
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HELMS: +24 TE MIIANA",
+      "bbox": [
+       460,
+       336,
+       775,
+       368
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHIELDS: CELD RESIST +22%",
+      "bbox": [
+       412,
+       368,
+       820,
+       400
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUMRED LEVEL: 12",
+      "bbox": [
+       471,
+       433,
+       765,
+       464
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + LEFT CLICK TE ME V E",
+      "bbox": [
+       410,
+       479,
+       825,
+       506
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "SAPPHIRE",
+      "CAN BE INSERTED INTO SecKETED ITEmS",
+      "WEAPONs: ADDs 4 - 7 Ce LD DAMAGE",
+      "ARMeR: +24 Te MIIANA",
+      "HeLms: +24 Te MIIANA",
+      "SHIELDS: CeLD RESIST + 22%",
+      "REQUmRED LEVEL: 12",
+      "CTRL + Left CLICK Te Me v E"
+     ],
+     "cleaned lines": [
+      "SAPPHIRE",
+      "CAN BE INSERTED INTO SECKETED ITEMS",
+      "WEAPONS: ADDS 4 - 7 CE LD DAMAGE",
+      "ARMER: +24 TE MIIANA",
+      "HELMS: +24 TE MIIANA",
+      "SHIELDS: CELD RESIST +22%",
+      "REQUMRED LEVEL: 12",
+      "CTRL + LEFT CLICK TE ME V E"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0025_normal_weapon_equipped.png": {
+  "split": "test",
+  "seconds": 0.32485869992524385,
+  "tooltips": [
+   {
+    "name": "War Sword",
+    "base": "War Sword",
+    "bbox": [
+     1788,
+     148,
+     2402,
+     409
+    ],
+    "name_bbox": [
+     2024,
+     164,
+     2196,
+     191
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "0 NE - HAND DAMAGE: 8 T 20",
+      "bbox": [
+       1895,
+       198,
+       2324,
+       224
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 43 OF 44",
+      "bbox": [
+       1950,
+       230,
+       2268,
+       256
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED DEXTERITY: 45",
+      "bbox": [
+       1927,
+       260,
+       2292,
+       292
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 7",
+      "bbox": [
+       1934,
+       292,
+       2284,
+       324
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SWE RD CLASS NE RMAL ATTACK SPEED",
+      "bbox": [
+       1824,
+       322,
+       2394,
+       356
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHFT + LEFT CLIC K TE UNEQUTP",
+      "bbox": [
+       1872,
+       370,
+       2348,
+       401
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "WAR SweRD",
+      "0 NE - HAND DAMAGE: 8 T 2 0",
+      "DURABILITY: 43 0f 44",
+      "REQURED DEXTERITY: 45",
+      "REQURED STRENGTH: 7  ",
+      "Swe RD CLASS Ne RMAL ATTAcK SPEED",
+      "ShFT + LEft CLIC K Te UNEQUTP"
+     ],
+     "cleaned lines": [
+      "WAR SWERD",
+      "0 NE - HAND DAMAGE: 8 T 20",
+      "DURABILITY: 43 OF 44",
+      "REQURED DEXTERITY: 45",
+      "REQURED STRENGTH: 7",
+      "SWE RD CLASS NE RMAL ATTACK SPEED",
+      "SHFT + LEFT CLIC K TE UNEQUTP"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0028_unique_charm_stash.png": {
+  "split": "test",
+  "seconds": 0.301750399870798,
+  "tooltips": [
+   {
+    "name": "Annihilus",
+    "base": "Small Charm",
+    "bbox": [
+     370,
+     565,
+     924,
+     856
+    ],
+    "name_bbox": [
+     572,
+     596,
+     725,
+     621
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "KEEP IN NVENTW RY TE GAIN BE NU S",
+      "bbox": [
+       384,
+       659,
+       910,
+       689
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED LEVEL: 70",
+      "bbox": [
+       494,
+       691,
+       798,
+       723
+      ]
+     },
+     {
+      "template": "%+d to All Skills",
+      "values": [
+       "+1"
+      ],
+      "text": "+1 TE ALL SKILLS",
+      "bbox": [
+       524,
+       723,
+       772,
+       751
+      ]
+     },
+     {
+      "template": "%+d to all Attributes",
+      "values": [
+       "+18"
+      ],
+      "text": "+18 TE ALL ATTRIBUTE S",
+      "bbox": [
+       478,
+       755,
+       818,
+       783
+      ]
+     },
+     {
+      "template": "All Resistances %+d",
+      "values": [
+       "+15"
+      ],
+      "text": "ALL RESISTANCES +15",
+      "bbox": [
+       495,
+       787,
+       799,
+       816
+      ]
+     },
+     {
+      "template": "%+d%% to Experience Gained",
+      "values": [
+       "+5"
+      ],
+      "text": "+5% TO EXPERIENCE GAINED",
+      "bbox": [
+       440,
+       819,
+       853,
+       849
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "AN NIHILU S",
+      "SmALL CHARM",
+      "KEEP IN NVENTW RY Te GAIN Be NU S",
+      "REQUIRED LEVEL: 70",
+      "+1 Te ALL SKILLS",
+      "+(8 Te ALL ATTRIBUTE S",
+      "ALL RESISTANCES +15",
+      "+5% T0 ExPERIENCE GAINED"
+     ],
+     "cleaned lines": [
+      "AN NIHILU S",
+      "SMALL CHARM",
+      "KEEP IN NVENTW RY TE GAIN BE NU S",
+      "REQUIRED LEVEL: 70",
+      "+1 TE ALL SKILLS",
+      "+18 TE ALL ATTRIBUTE S",
+      "ALL RESISTANCES +15",
+      "+5% TO EXPERIENCE GAINED"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0032_runeword_chest_mercenary.png": {
+  "split": "test",
+  "seconds": 0.3868670999072492,
+  "tooltips": [
+   {
+    "name": "Treachery",
+    "base": null,
+    "bbox": [
+     221,
+     630,
+     1012,
+     1128
+    ],
+    "name_bbox": [
+     536,
+     641,
+     698,
+     669
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "SHAELTAULLEM",
+      "bbox": [
+       504,
+       705,
+       730,
+       733
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 425",
+      "bbox": [
+       518,
+       737,
+       718,
+       767
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 51 OF 60",
+      "bbox": [
+       458,
+       769,
+       780,
+       799
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 196",
+      "bbox": [
+       432,
+       801,
+       804,
+       831
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 59",
+      "bbox": [
+       467,
+       833,
+       768,
+       864
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "25% CHANCE TE CAST LEVEL 15 VENEM 0 N STRIKING",
+      "bbox": [
+       238,
+       864,
+       996,
+       896
+      ]
+     },
+     {
+      "template": "%d%% Chance to cast level %d %s when struck",
+      "values": [
+       "5",
+       "15",
+       "FADE"
+      ],
+      "text": "5% CHANCE TE CAST LEVEL 15 FADE WHEN STRUCK",
+      "bbox": [
+       256,
+       897,
+       980,
+       927
+      ]
+     },
+     {
+      "template": "%+d to Assassin Skill Levels",
+      "values": [
+       "+2"
+      ],
+      "text": "+2 TE ASSASSIN SKILL LEVELS",
+      "bbox": [
+       410,
+       929,
+       830,
+       957
+      ]
+     },
+     {
+      "template": "%+d%% Increased Attack Speed",
+      "values": [
+       "+45"
+      ],
+      "text": "+45% INCREASED ATTACK SPEED",
+      "bbox": [
+       386,
+       961,
+       848,
+       989
+      ]
+     },
+     {
+      "template": "%+d%% Faster Hit Recovery",
+      "values": [
+       "+20"
+      ],
+      "text": "+20% FASTER HIT RECEVERY",
+      "bbox": [
+       406,
+       991,
+       824,
+       1023
+      ]
+     },
+     {
+      "template": "Cold Resist %+d%%",
+      "values": [
+       "+30"
+      ],
+      "text": "CELD RESIST +30%",
+      "bbox": [
+       476,
+       1024,
+       758,
+       1056
+      ]
+     },
+     {
+      "template": "%d%% Extra Gold from Monsters",
+      "values": [
+       "50"
+      ],
+      "text": "50% EXTRA GELD FRE M MENSTERS",
+      "bbox": [
+       364,
+       1057,
+       872,
+       1085
+      ]
+     },
+     {
+      "template": "Socketed (%d)",
+      "values": [
+       "3"
+      ],
+      "text": "SECKETED (3 )",
+      "bbox": [
+       513,
+       1088,
+       718,
+       1120
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "TREACHERY",
+      "SHAELTAULLEm",
+      "DEFENSE: 425",
+      "DURABILITY: 51 0f 60",
+      "REQURED STRENGTH: 19 6",
+      "REQuRED LeveL: 59",
+      "2 5 % CHANCE Te CAST LEVEL 15 VENem 0 N STRIKING",
+      "5 % CHANCE Te CAST LEVEL 15 FADE WHEN STRUCK",
+      "+2 Te AsSASSIN SKILL LEVELS",
+      "+45% INCREASED ATTACK SPEED",
+      "+20% FASTER Hit RECeVERY",
+      "CeLD RESIST + 30%",
+      "5 0% ExTRA GeLD FRe m MeNSTERS",
+      "SecKETED (3 )"
+     ],
+     "cleaned lines": [
+      "TREACHERY",
+      "SHAELTAULLEM",
+      "DEFENSE: 425",
+      "DURABILITY: 51 OF 60",
+      "REQURED STRENGTH: 196",
+      "REQURED LEVEL: 59",
+      "25% CHANCE TE CAST LEVEL 15 VENEM 0 N STRIKING",
+      "5% CHANCE TE CAST LEVEL 15 FADE WHEN STRUCK",
+      "+2 TE ASSASSIN SKILL LEVELS",
+      "+45% INCREASED ATTACK SPEED",
+      "+20% FASTER HIT RECEVERY",
+      "CELD RESIST +30%",
+      "50% EXTRA GELD FRE M MENSTERS",
+      "SECKETED (3 )"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0035_set_boots_stash.png": {
+  "split": "test",
+  "seconds": 0.6975479000248015,
+  "tooltips": [
+   {
+    "name": "Sandstorm Trek",
+    "base": "Scarabshell Boots",
+    "bbox": [
+     742,
+     154,
+     1558,
+     697
+    ],
+    "name_bbox": [
+     1023,
+     164,
+     1280,
+     196
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 176",
+      "bbox": [
+       1053,
+       229,
+       1252,
+       260
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 14 OF 14",
+      "bbox": [
+       996,
+       261,
+       1308,
+       291
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 91",
+      "bbox": [
+       975,
+       293,
+       1328,
+       324
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 64",
+      "bbox": [
+       1001,
+       325,
+       1302,
+       356
+      ]
+     },
+     {
+      "template": "%+d%% Faster Run/Walk",
+      "values": [
+       "+20"
+      ],
+      "text": "+20% FASTER RUN/WALK",
+      "bbox": [
+       968,
+       357,
+       1338,
+       385
+      ]
+     },
+     {
+      "template": "%+d%% Faster Hit Recovery",
+      "values": [
+       "+20"
+      ],
+      "text": "+20% FASTER HT RECEVERY",
+      "bbox": [
+       944,
+       389,
+       1360,
+       417
+      ]
+     },
+     {
+      "template": "%+d%% Enhanced Defense",
+      "values": [
+       "+167"
+      ],
+      "text": "+167E ENHANCED DEFENSE",
+      "bbox": [
+       954,
+       421,
+       1348,
+       452
+      ]
+     },
+     {
+      "template": "%+d to Strength",
+      "values": [
+       "15"
+      ],
+      "text": "15 TE STRENGTH",
+      "bbox": [
+       1040,
+       453,
+       1280,
+       481
+      ]
+     },
+     {
+      "template": "%+d to Vitality",
+      "values": [],
+      "text": "+ TE VITALITY",
+      "bbox": [
+       1032,
+       484,
+       1270,
+       516
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "+88 MAXIUM STAMNA (BASED ON CHARACTER LEVEL)",
+      "bbox": [
+       750,
+       516,
+       1550,
+       548
+      ]
+     },
+     {
+      "template": "%d%% Slower Stamina Drain",
+      "values": [
+       "50"
+      ],
+      "text": "50% SLEWER STAMINA DRAIN",
+      "bbox": [
+       932,
+       547,
+       1368,
+       578
+      ]
+     },
+     {
+      "template": "Poison Resist %+d%%",
+      "values": [
+       "+46"
+      ],
+      "text": "PESEN RESIST +46%",
+      "bbox": [
+       999,
+       581,
+       1300,
+       609
+      ]
+     },
+     {
+      "template": "Repairs %d durability per second",
+      "values": [
+       "20"
+      ],
+      "text": "REPAIRS DURABILITY IN 20 SECENDS",
+      "bbox": [
+       880,
+       613,
+       1424,
+       643
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CURRENTLY EQUIPPED",
+      "bbox": [
+       995,
+       657,
+       1309,
+       693
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "SANDSTe RM TREK",
+      "ScARABSHELL Be dTs",
+      "DEFENSE: 176",
+      "DURABILITY: 14 0F 14",
+      "REQURED STRENGTH: 9 (",
+      "REQURED LEVEL: 64",
+      "+20% FASTER RUN/WALK",
+      "+20% FASTER Ht RECeVERY",
+      "+167e ENHANCED DEFENSE",
+      "15 Te STRENGTH",
+      "+ Te VItALITY",
+      "+ 8 8 MAXIUm STAMNA (BASED 0N CHARACTER LEVEL)",
+      "5 0% SLewER STAMINA DRAIN",
+      "PeseN RESIST +4 6 %",
+      "REPAIRS DURABILITY IN 20 SECeNDS",
+      "CURRENTLY EQUIPPED"
+     ],
+     "cleaned lines": [
+      "SANDSTE RM TREK",
+      "SCARABSHELL BE DTS",
+      "DEFENSE: 176",
+      "DURABILITY: 14 OF 14",
+      "REQURED STRENGTH: 91",
+      "REQURED LEVEL: 64",
+      "+20% FASTER RUN/WALK",
+      "+20% FASTER HT RECEVERY",
+      "+167E ENHANCED DEFENSE",
+      "15 TE STRENGTH",
+      "+ TE VITALITY",
+      "+88 MAXIUM STAMNA (BASED ON CHARACTER LEVEL)",
+      "50% SLEWER STAMINA DRAIN",
+      "PESEN RESIST +46%",
+      "REPAIRS DURABILITY IN 20 SECENDS",
+      "CURRENTLY EQUIPPED"
+     ]
+    },
+    "rejected": false
+   },
+   {
+    "name": "Sigon's Sabot",
+    "base": "Greaves",
+    "bbox": [
+     281,
+     154,
+     722,
+     758
+    ],
+    "name_bbox": [
+     394,
+     165,
+     608,
+     193
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 14",
+      "bbox": [
+       412,
+       229,
+       588,
+       257
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 20 OF 24",
+      "bbox": [
+       337,
+       261,
+       664,
+       291
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 70",
+      "bbox": [
+       317,
+       293,
+       684,
+       324
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 6",
+      "bbox": [
+       359,
+       326,
+       640,
+       356
+      ]
+     },
+     {
+      "template": "%+d%% Faster Run/Walk",
+      "values": [
+       "+20"
+      ],
+      "text": "+20% FASTER RUN/WALK",
+      "bbox": [
+       318,
+       357,
+       686,
+       385
+      ]
+     },
+     {
+      "template": "Cold Resist %+d%%",
+      "values": [
+       "+40"
+      ],
+      "text": "CELD RESIST +40%",
+      "bbox": [
+       360,
+       389,
+       640,
+       417
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SIGEN'S CEMPLETE STEEL",
+      "bbox": [
+       316,
+       453,
+       686,
+       481
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SIGEN'S GUARD",
+      "bbox": [
+       390,
+       484,
+       610,
+       513
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SIGE N'S WRAP",
+      "bbox": [
+       396,
+       515,
+       605,
+       548
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "STGEN'S SAB OT",
+      "bbox": [
+       394,
+       548,
+       608,
+       580
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SIGEN'S SHELTER",
+      "bbox": [
+       378,
+       581,
+       622,
+       609
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SIGEN'S VISE R",
+      "bbox": [
+       396,
+       611,
+       607,
+       644
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SIGEN'S GAGE",
+      "bbox": [
+       400,
+       645,
+       598,
+       673
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SAIFT LEFT CLICK TO EQUIP",
+      "bbox": [
+       284,
+       689,
+       719,
+       725
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HELD SHIFT TE CEMPARE",
+      "bbox": [
+       320,
+       723,
+       682,
+       751
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "SIGeN's SABOT",
+      "GREAVES",
+      "DEFENSE: 14",
+      "DURABILITY: 20 0f 24",
+      "REQURED STRENGTH: 70",
+      "REQURED LEVEL: 6",
+      "+20% FASTER RuN/WALK",
+      "CeLD RESIST +40%",
+      "SIGen's CemPLETE STEEL",
+      "SIGeN's GUARD",
+      "SIGe N's WRAP",
+      "STGeN's SAB 0T",
+      "SIGeN's SHELTER",
+      "SIGeN's Vise R",
+      "SIGeN's GAGE",
+      "SAIFT Left CLICK To EQUIP",
+      "HeLD SHIFT Te CemPARE"
+     ],
+     "cleaned lines": [
+      "SIGEN'S SABOT",
+      "GREAVES",
+      "DEFENSE: 14",
+      "DURABILITY: 20 OF 24",
+      "REQURED STRENGTH: 70",
+      "REQURED LEVEL: 6",
+      "+20% FASTER RUN/WALK",
+      "CELD RESIST +40%",
+      "SIGEN'S CEMPLETE STEEL",
+      "SIGEN'S GUARD",
+      "SIGE N'S WRAP",
+      "STGEN'S SAB OT",
+      "SIGEN'S SHELTER",
+      "SIGEN'S VISE R",
+      "SIGEN'S GAGE",
+      "SAIFT LEFT CLICK TO EQUIP",
+      "HELD SHIFT TE CEMPARE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0039_misc_stash.png": {
+  "split": "test",
+  "seconds": 0.2597203999757767,
+  "tooltips": [
+   {
+    "name": null,
+    "base": null,
+    "bbox": [
+     158,
+     429,
+     1392,
+     554
+    ],
+    "name_bbox": [
+     158,
+     429,
+     1392,
+     554
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "FULL REJUVENATIG N PETIE N",
+      "bbox": [
+       570,
+       436,
+       981,
+       474
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + SHIFT + LEFT CLICK TE MEVE TE HE RADRIC CUBE (RIGHT CLICK TE MEVE 3 )",
+      "bbox": [
+       168,
+       483,
+       1386,
+       517
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHIFT + LEFT CLICK TE EQUIP",
+      "bbox": [
+       562,
+       516,
+       996,
+       551
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "FuLL REJUvENATIG N PeTie N",
+      "CTRL + SHIFT + LEFt CLICK Te Meve Te He RADRIC CUBE (RIGHT CLICK Te MevE 3 )",
+      "SHIFT + LEFT CLICK Te EQUIP"
+     ],
+     "cleaned lines": [
+      "FULL REJUVENATIG N PETIE N",
+      "CTRL + SHIFT + LEFT CLICK TE MEVE TE HE RADRIC CUBE (RIGHT CLICK TE MEVE 3 )",
+      "SHIFT + LEFT CLICK TE EQUIP"
+     ]
+    },
+    "rejected": true
+   }
+  ]
+ },
+ "0042_magic_offhand_shop.png": {
+  "split": "test",
+  "seconds": 1.0064240999054164,
+  "tooltips": [
+   {
+    "name": "Bverrit Keep",
+    "base": "Tower Shield",
+    "bbox": [
+     1794,
+     340,
+     2398,
+     752
+    ],
+    "name_bbox": [
+     1979,
+     381,
+     2178,
+     412
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 82",
+      "bbox": [
+       1985,
+       445,
+       2170,
+       478
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CHANCE TE BLECK: 54%",
+      "bbox": [
+       1903,
+       477,
+       2250,
+       506
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 58 EF 156",
+      "bbox": [
+       1911,
+       508,
+       2244,
+       539
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 75",
+      "bbox": [
+       1897,
+       541,
+       2256,
+       573
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 19",
+      "bbox": [
+       1929,
+       574,
+       2226,
+       602
+      ]
+     },
+     {
+      "template": "%d%% Increased Chance of Blocking",
+      "values": [
+       "10"
+      ],
+      "text": "10% INCREASED CHANCE EF BLECKNG",
+      "bbox": [
+       1802,
+       605,
+       2354,
+       636
+      ]
+     },
+     {
+      "template": "%+d%% Enhanced Defense",
+      "values": [
+       "+0"
+      ],
+      "text": "+0% ENHANCED DEFENSE",
+      "bbox": [
+       1880,
+       636,
+       2276,
+       669
+      ]
+     },
+     {
+      "template": "%+d Defense",
+      "values": [
+       "+30"
+      ],
+      "text": "+30 DEFENSE",
+      "bbox": [
+       1978,
+       668,
+       2176,
+       701
+      ]
+     },
+     {
+      "template": "%+d to Strength",
+      "values": [
+       "5"
+      ],
+      "text": "5 TE STRENGTH",
+      "bbox": [
+       1975,
+       701,
+       2198,
+       733
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "FID E P EMT +7506",
+      "bbox": [
+       1949,
+       732,
+       2208,
+       752
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "SELL VALUEE 4719",
+      "BvERRIT KEEP",
+      "TeweR SAIELD",
+      "DEFENSE: 82",
+      "CHANCE Te BLecK: 54%",
+      "DuRABILITY: 5 8 ef 15 6",
+      "REQURED STRENGTH: 75",
+      "REQURED LEVEL: 19",
+      "I0% INcREASED CHANCE ef BLecKNG",
+      "+0 % ENHANCED DEFENSE",
+      "+30 DEFENSE",
+      "5 Te StRENGTH",
+      "Fid E P EMT +7506"
+     ],
+     "cleaned lines": [
+      "SELL VALUEE 4719",
+      "BVERRIT KEEP",
+      "TEWER SAIELD",
+      "DEFENSE: 82",
+      "CHANCE TE BLECK: 54%",
+      "DURABILITY: 58 EF 156",
+      "REQURED STRENGTH: 75",
+      "REQURED LEVEL: 19",
+      "10% INCREASED CHANCE EF BLECKNG",
+      "+0% ENHANCED DEFENSE",
+      "+30 DEFENSE",
+      "5 TE STRENGTH",
+      "FID E P EMT +7506"
+     ]
+    },
+    "rejected": false
+   },
+   {
+    "name": "The Oculus",
+    "base": "Swirling Crystal",
+    "bbox": [
+     972,
+     340,
+     1774,
+     1010
+    ],
+    "name_bbox": [
+     1283,
+     381,
+     1465,
+     411
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "IST",
+      "bbox": [
+       1349,
+       446,
+       1397,
+       472
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "NE HAND DAMAGE: 18 TE 42",
+      "bbox": [
+       1180,
+       477,
+       1593,
+       506
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 50 OF 50",
+      "bbox": [
+       1206,
+       509,
+       1541,
+       539
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "(SERCERESS ONLY)",
+      "bbox": [
+       1239,
+       540,
+       1505,
+       571
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUTRED LEVEL: 51",
+      "bbox": [
+       1226,
+       573,
+       1519,
+       605
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "STAFF CLASS NE RMAL ATTACK SPEED",
+      "bbox": [
+       1094,
+       604,
+       1650,
+       637
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "25% CHANCE TE CAST LEVEL ( TELEPE RT WHEN STRUCK",
+      "bbox": [
+       977,
+       634,
+       1770,
+       670
+      ]
+     },
+     {
+      "template": "%+d to Sorceress Skill Levels",
+      "values": [
+       "+3"
+      ],
+      "text": "+3 TE SERCERESS SKILL LEVELS",
+      "bbox": [
+       1151,
+       669,
+       1597,
+       701
+      ]
+     },
+     {
+      "template": "%+d%% Faster Cast Rate",
+      "values": [
+       "+30"
+      ],
+      "text": "+30% FASTER CAST RATE",
+      "bbox": [
+       1189,
+       701,
+       1555,
+       730
+      ]
+     },
+     {
+      "template": "%+d%% Enhanced Defense",
+      "values": [
+       "+20"
+      ],
+      "text": "+20% ENHANCED DEFENSE",
+      "bbox": [
+       1179,
+       733,
+       1565,
+       765
+      ]
+     },
+     {
+      "template": "%+d to Vitality",
+      "values": [
+       "+20"
+      ],
+      "text": "+20 TE VITALITY",
+      "bbox": [
+       1245,
+       766,
+       1499,
+       792
+      ]
+     },
+     {
+      "template": "%+d to Energy",
+      "values": [
+       "+20"
+      ],
+      "text": "+20 TE ENERGY",
+      "bbox": [
+       1257,
+       797,
+       1491,
+       828
+      ]
+     },
+     {
+      "template": "All Resistances %+d",
+      "values": [
+       "+20"
+      ],
+      "text": "ALL RESISTANCES +20",
+      "bbox": [
+       1213,
+       829,
+       1531,
+       858
+      ]
+     },
+     {
+      "template": "%+d to Mana after each Kill",
+      "values": [
+       "+5"
+      ],
+      "text": "+5 TE MANA AFTER EACH KILL",
+      "bbox": [
+       1155,
+       860,
+       1592,
+       891
+      ]
+     },
+     {
+      "template": "%d%% Better Chance of Getting Magic Items",
+      "values": [
+       "80"
+      ],
+      "text": "80% BETTER CHANCE EF GETTING MAGIC ITEMS",
+      "bbox": [
+       1027,
+       893,
+       1719,
+       925
+      ]
+     },
+     {
+      "template": "Socketed (%d)",
+      "values": [],
+      "text": "SECKETED (I )",
+      "bbox": [
+       1272,
+       924,
+       1471,
+       956
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CURRENTLY EQUPPED",
+      "bbox": [
+       1216,
+       971,
+       1529,
+       1003
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "SELL VALUE: 5645",
+      "TAE ecULUs",
+      "SwIRLING CRYSTAL",
+      "Ist",
+      "NE HAND DAMAGE: 18 Te 42",
+      "DURABILITY: 50 0f 50",
+      "(SeRCERESS 0NLY)",
+      "REQUTRED LEVEL: 5 1",
+      "STAFF CLASS Ne RMAL ATTAcK SPEED",
+      "2 5 % CHANCE Te CAST LEVEL ( TELEPe RT WHEN STRUCK",
+      "+3 Te SeRCERESS SKILL LEVELS",
+      "+30% FASTER CAST RATE",
+      "+20% ENHANCED DEFENSE",
+      "+20 Te VITALITY",
+      "+20 Te ENERGY",
+      "ALL RESISTANCES + 20",
+      "+5 Te MANA AFTER EACH KILL",
+      "8 0% BETTER CHANCE eF GETTING MAGIc ITEMS",
+      "SecKETED (I )",
+      "CuRRENTLY EQUPPED"
+     ],
+     "cleaned lines": [
+      "SELL VALUE: 5645",
+      "TAE ECULUS",
+      "SWIRLING CRYSTAL",
+      "IST",
+      "NE HAND DAMAGE: 18 TE 42",
+      "DURABILITY: 50 OF 50",
+      "(SERCERESS ONLY)",
+      "REQUTRED LEVEL: 51",
+      "STAFF CLASS NE RMAL ATTACK SPEED",
+      "25% CHANCE TE CAST LEVEL ( TELEPE RT WHEN STRUCK",
+      "+3 TE SERCERESS SKILL LEVELS",
+      "+30% FASTER CAST RATE",
+      "+20% ENHANCED DEFENSE",
+      "+20 TE VITALITY",
+      "+20 TE ENERGY",
+      "ALL RESISTANCES +20",
+      "+5 TE MANA AFTER EACH KILL",
+      "80% BETTER CHANCE EF GETTING MAGIC ITEMS",
+      "SECKETED (I )",
+      "CURRENTLY EQUPPED"
+     ]
+    },
+    "rejected": false
+   },
+   {
+    "name": "Large Shield Of Balance",
+    "base": "Large Shield",
+    "bbox": [
+     522,
+     340,
+     953,
+     688
+    ],
+    "name_bbox": [
+     548,
+     380,
+     928,
+     412
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 13",
+      "bbox": [
+       649,
+       414,
+       828,
+       444
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CHANCE TE BLECK: 32%",
+      "bbox": [
+       566,
+       446,
+       912,
+       476
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 24 GF 24",
+      "bbox": [
+       578,
+       478,
+       896,
+       507
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 34",
+      "bbox": [
+       560,
+       509,
+       916,
+       542
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED LEVEL: 3",
+      "bbox": [
+       598,
+       542,
+       877,
+       574
+      ]
+     },
+     {
+      "template": "%+d%% Faster Hit Recovery",
+      "values": [
+       "+10"
+      ],
+      "text": "+10% FASTE R HIT RECEVERY",
+      "bbox": [
+       533,
+       574,
+       944,
+       601
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "RGHT CLICK TD BUY",
+      "bbox": [
+       591,
+       620,
+       886,
+       648
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HE LP SAIFT TE CE MPARE",
+      "bbox": [
+       556,
+       652,
+       916,
+       680
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "Cest: 2337",
+      "LARGE SHIELD 0F BALANCE",
+      "DEFENSE: 13",
+      "CHANCE Te BLeck: 32%",
+      "DURABILITY: 24 GF 24",
+      "REQURED STRENGTH: 34",
+      "REQUIRED LEvel: 3",
+      "+I0 % FASTE R Hit RecevERY",
+      "RGht CLICK Td Buy",
+      "He Lp SAIFT Te Ce MPARE"
+     ],
+     "cleaned lines": [
+      "CEST: 2337",
+      "LARGE SHIELD OF BALANCE",
+      "DEFENSE: 13",
+      "CHANCE TE BLECK: 32%",
+      "DURABILITY: 24 GF 24",
+      "REQURED STRENGTH: 34",
+      "REQUIRED LEVEL: 3",
+      "+10% FASTE R HIT RECEVERY",
+      "RGHT CLICK TD BUY",
+      "HE LP SAIFT TE CE MPARE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0045_magic_chest_shop.png": {
+  "split": "test",
+  "seconds": 0.8250601999461651,
+  "tooltips": [
+   {
+    "name": "Peace",
+    "base": null,
+    "bbox": [
+     1052,
+     194,
+     1920,
+     769
+    ],
+    "name_bbox": [
+     1442,
+     238,
+     1530,
+     264
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "SHAELTHULAM N",
+      "bbox": [
+       1368,
+       300,
+       1602,
+       328
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 229",
+      "bbox": [
+       1388,
+       332,
+       1588,
+       362
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 53 OF 60",
+      "bbox": [
+       1323,
+       360,
+       1650,
+       397
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED STRENGTH: 55",
+      "bbox": [
+       1307,
+       396,
+       1664,
+       427
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 29",
+      "bbox": [
+       1337,
+       428,
+       1636,
+       459
+      ]
+     },
+     {
+      "template": "%d%% Chance to cast level %d %s on striking",
+      "values": [
+       "2",
+       "15",
+       "VALKYRIE"
+      ],
+      "text": "2% CHANCE TE CAST LEVEL 15 VALKYRIE E N STRIKING",
+      "bbox": [
+       1102,
+       459,
+       1872,
+       491
+      ]
+     },
+     {
+      "template": "%d%% Chance to cast level %d %s when struck",
+      "values": [
+       "4",
+       "5",
+       "SLEW MSSLES"
+      ],
+      "text": "4% CHANCE TE CAST LEVEL 5 SLEW MSSLES WHEN STRUCK",
+      "bbox": [
+       1062,
+       492,
+       1910,
+       520
+      ]
+     },
+     {
+      "template": "%+d to Amazon Skill Levels",
+      "values": [
+       "+2"
+      ],
+      "text": "+2 TE AMAZEN SKILL LEVELS",
+      "bbox": [
+       1276,
+       524,
+       1698,
+       552
+      ]
+     },
+     {
+      "template": "%+d%% Faster Hit Recovery",
+      "values": [
+       "+20"
+      ],
+      "text": "+20% FASTER HT RECEVERY",
+      "bbox": [
+       1278,
+       556,
+       1694,
+       584
+      ]
+     },
+     {
+      "template": "%+d to %s",
+      "values": [
+       "+2",
+       "CRITICAL STRIKE"
+      ],
+      "text": "+2 TE CRITICAL STRIKE",
+      "bbox": [
+       1318,
+       587,
+       1654,
+       619
+      ]
+     },
+     {
+      "template": "Cold Resist %+d%%",
+      "values": [
+       "+30"
+      ],
+      "text": "CELD RESIST +30%",
+      "bbox": [
+       1346,
+       620,
+       1626,
+       648
+      ]
+     },
+     {
+      "template": "Attacker Takes Damage of %d",
+      "values": [
+       "14"
+      ],
+      "text": "ATTACKER TAKES DAMAGE E F 14",
+      "bbox": [
+       1254,
+       652,
+       1720,
+       682
+      ]
+     },
+     {
+      "template": "Socketed (%d)",
+      "values": [
+       "3"
+      ],
+      "text": "SECKETED (3 )",
+      "bbox": [
+       1384,
+       684,
+       1588,
+       716
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CURRENTLY EQUIPPED",
+      "bbox": [
+       1329,
+       729,
+       1642,
+       761
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "SELL VALUE: 30000",
+      "PEAce",
+      "SHAELTHULAM N",
+      "DEFENSE: 229",
+      "DuRABILITY: 53 0F 60",
+      "REQUIRED STRENGTH: 5 5",
+      "REQURED LEvEL: 29",
+      "2 % CHANCE Te CAST LEVEL 15 VALKYRIE e N STRIKING",
+      "4% CHANCE Te CAST LEVEL 5 SLew MSsLES WHEN STRUCK",
+      "+2 Te AmAZeN SKILL LEVELS",
+      "+20% FASTER Ht RECeVERY",
+      "+2 Te CRITICAL STRIKE",
+      "CeLD RESIST + 30%",
+      "ATTACKER TAKES DAMAGE e F 14",
+      "SecKETED (3 )",
+      "CuRRENTLY EQUIPPED"
+     ],
+     "cleaned lines": [
+      "SELL VALUE: 30000",
+      "PEACE",
+      "SHAELTHULAM N",
+      "DEFENSE: 229",
+      "DURABILITY: 53 OF 60",
+      "REQUIRED STRENGTH: 55",
+      "REQURED LEVEL: 29",
+      "2% CHANCE TE CAST LEVEL 15 VALKYRIE E N STRIKING",
+      "4% CHANCE TE CAST LEVEL 5 SLEW MSSLES WHEN STRUCK",
+      "+2 TE AMAZEN SKILL LEVELS",
+      "+20% FASTER HT RECEVERY",
+      "+2 TE CRITICAL STRIKE",
+      "CELD RESIST +30%",
+      "ATTACKER TAKES DAMAGE E F 14",
+      "SECKETED (3 )",
+      "CURRENTLY EQUIPPED"
+     ]
+    },
+    "rejected": false
+   },
+   {
+    "name": "Field Plate 0 F Charged Be Lt",
+    "base": "Field Plate",
+    "bbox": [
+     160,
+     195,
+     1038,
+     511
+    ],
+    "name_bbox": [
+     376,
+     238,
+     822,
+     266
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 105",
+      "bbox": [
+       497,
+       269,
+       700,
+       300
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 48 OF 48",
+      "bbox": [
+       439,
+       300,
+       757,
+       331
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED STRENGTH: 55",
+      "bbox": [
+       420,
+       333,
+       776,
+       365
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 12",
+      "bbox": [
+       453,
+       365,
+       746,
+       397
+      ]
+     },
+     {
+      "template": "%d%% Chance to cast level %d %s when struck",
+      "values": [
+       "12",
+       "4",
+       "CHARGED BE LT"
+      ],
+      "text": "12% CHANCE TE CAST LEVEL 4 CHARGED BE LT WHEN STRUCK",
+      "bbox": [
+       168,
+       398,
+       1028,
+       426
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "RIGHT CLICK TE BUY",
+      "bbox": [
+       453,
+       444,
+       746,
+       471
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HE LD SHIFT TE C MPAR E",
+      "bbox": [
+       418,
+       475,
+       778,
+       503
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "Ce sT: 48640",
+      "FIELD PLATE 0 F CHARGED Be LT",
+      "DEFENSE: 105",
+      "DURABILITY: 48 0F 48",
+      "REQUIRED STRENGTH: 5 5",
+      "REQURED LEVEL: 12",
+      "12% CHANCE Te CAST LEVEL 4 CHARGED Be LT WHEN STRUCK",
+      "RIGHT CLICK Te BUy",
+      "He LD ShIFT Te C mPAR E"
+     ],
+     "cleaned lines": [
+      "CE ST: 48640",
+      "FIELD PLATE 0 F CHARGED BE LT",
+      "DEFENSE: 105",
+      "DURABILITY: 48 OF 48",
+      "REQUIRED STRENGTH: 55",
+      "REQURED LEVEL: 12",
+      "12% CHANCE TE CAST LEVEL 4 CHARGED BE LT WHEN STRUCK",
+      "RIGHT CLICK TE BUY",
+      "HE LD SHIFT TE C MPAR E"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0048_normal_belt_shop.png": {
+  "split": "test",
+  "seconds": 0.1802987998817116,
+  "tooltips": [
+   {
+    "name": "Plated Belt",
+    "base": "Plated Belt",
+    "bbox": [
+     664,
+     265,
+     1042,
+     453
+    ],
+    "name_bbox": [
+     762,
+     307,
+     947,
+     337
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "UNIDENTIFIED",
+      "bbox": [
+       752,
+       338,
+       958,
+       368
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "RIGHT CLICK TO BUY",
+      "bbox": [
+       708,
+       385,
+       1002,
+       413
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HE LD SHIFT TW COMPARE",
+      "bbox": [
+       672,
+       416,
+       1034,
+       446
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "Cest: 42723",
+      "PLATED BELT",
+      "UNIDENTIFIED",
+      "RIGHT CLICK T0 Buy",
+      "He LD SHIFT TW C0mPARE"
+     ],
+     "cleaned lines": [
+      "CEST: 42723",
+      "PLATED BELT",
+      "UNIDENTIFIED",
+      "RIGHT CLICK TO BUY",
+      "HE LD SHIFT TW COMPARE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0052_unique_belt_equipped.png": {
+  "split": "test",
+  "seconds": 0.3408407000824809,
+  "tooltips": [
+   {
+    "name": "Goldwrap",
+    "base": "Heavy Belt",
+    "bbox": [
+     1589,
+     181,
+     2320,
+     752
+    ],
+    "name_bbox": [
+     1867,
+     188,
+     2020,
+     220
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 35",
+      "bbox": [
+       1854,
+       253,
+       2036,
+       283
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "BELT SIZE: +8 SLETS",
+      "bbox": [
+       1793,
+       285,
+       2094,
+       314
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: II OF 18",
+      "bbox": [
+       1789,
+       316,
+       2098,
+       349
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED STRENGTH: 45",
+      "bbox": [
+       1765,
+       349,
+       2122,
+       380
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 27",
+      "bbox": [
+       1793,
+       381,
+       2094,
+       412
+      ]
+     },
+     {
+      "template": "%+d%% Increased Attack Speed",
+      "values": [
+       "+0"
+      ],
+      "text": "+0% INCREASE D ATTACK SPEED",
+      "bbox": [
+       1710,
+       413,
+       2178,
+       441
+      ]
+     },
+     {
+      "template": "%+d%% Enhanced Defense",
+      "values": [
+       "+50"
+      ],
+      "text": "+50% ENHANCED DEFENSE",
+      "bbox": [
+       1750,
+       445,
+       2136,
+       476
+      ]
+     },
+     {
+      "template": "%+d Defense",
+      "values": [
+       "+25"
+      ],
+      "text": "+25 DEFENSE",
+      "bbox": [
+       1848,
+       477,
+       2038,
+       508
+      ]
+     },
+     {
+      "template": "%d%% Extra Gold from Monsters",
+      "values": [
+       "51"
+      ],
+      "text": "51% EXTRA GELD FREM MENSTERS",
+      "bbox": [
+       1696,
+       508,
+       2194,
+       539
+      ]
+     },
+     {
+      "template": "%d%% Better Chance of Getting Magic Items",
+      "values": [
+       "30"
+      ],
+      "text": "30% BETTER CHANCE OF GETTING IAGIC ITEMS",
+      "bbox": [
+       1598,
+       541,
+       2290,
+       571
+      ]
+     },
+     {
+      "template": "%+d to Light Radius",
+      "values": [
+       "+2"
+      ],
+      "text": "+2 TO LIGHT RADIUS",
+      "bbox": [
+       1796,
+       573,
+       2094,
+       601
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SAIFT LEFT CLICK TE UNEQUIP",
+      "bbox": [
+       1706,
+       618,
+       2184,
+       651
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "GeLDWRAP",
+      "HEAvY BELT",
+      "DEFENSE: 35",
+      "BELT SIze: + 8 SLets",
+      "DuRABILITY: II 0F I 8",
+      "REQUIRED STRENGTH: 45",
+      "REQuRED LEvEL: 27",
+      "+0% INCREASE D ATTAcK SPEED",
+      "+50% ENHANCED DEFENSE",
+      "+25 DEFENSE",
+      "5 1 % ExTRA GeLD FReM MeNSTERS",
+      "30% BETTER CHANCE 0F GETTING IAGIC ITEMS",
+      "+2 T0 LIGht RADIUS",
+      "SAIFT Left CLICK Te UNEQUIP"
+     ],
+     "cleaned lines": [
+      "GELDWRAP",
+      "HEAVY BELT",
+      "DEFENSE: 35",
+      "BELT SIZE: +8 SLETS",
+      "DURABILITY: II OF 18",
+      "REQUIRED STRENGTH: 45",
+      "REQURED LEVEL: 27",
+      "+0% INCREASE D ATTACK SPEED",
+      "+50% ENHANCED DEFENSE",
+      "+25 DEFENSE",
+      "51% EXTRA GELD FREM MENSTERS",
+      "30% BETTER CHANCE OF GETTING IAGIC ITEMS",
+      "+2 TO LIGHT RADIUS",
+      "SAIFT LEFT CLICK TE UNEQUIP"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0055_set_boots_stash.png": {
+  "split": "test",
+  "seconds": 0.4521848000586033,
+  "tooltips": [
+   {
+    "name": "Horazon's Legacy",
+    "base": "Mirrored Boots",
+    "bbox": [
+     466,
+     584,
+     1123,
+     1282
+    ],
+    "name_bbox": [
+     658,
+     591,
+     932,
+     620
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 64",
+      "bbox": [
+       703,
+       656,
+       886,
+       687
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 17 OF 18",
+      "bbox": [
+       638,
+       685,
+       953,
+       721
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED STRENGTH: 15",
+      "bbox": [
+       611,
+       720,
+       978,
+       751
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 67",
+      "bbox": [
+       644,
+       752,
+       944,
+       782
+      ]
+     },
+     {
+      "template": "%+d%% Faster Run/Walk",
+      "values": [
+       "+30"
+      ],
+      "text": "+30% FASTER RUN/WALK",
+      "bbox": [
+       612,
+       784,
+       980,
+       812
+      ]
+     },
+     {
+      "template": "%+d to Strength",
+      "values": [
+       "+14"
+      ],
+      "text": "+14 TE STRENGTH",
+      "bbox": [
+       666,
+       816,
+       922,
+       844
+      ]
+     },
+     {
+      "template": "%+d to Dexterity",
+      "values": [
+       "+0"
+      ],
+      "text": "+0 TE DEXTERITY",
+      "bbox": [
+       658,
+       848,
+       932,
+       876
+      ]
+     },
+     {
+      "template": "Magic Resist %+d%%",
+      "values": [
+       "+27"
+      ],
+      "text": "MAGIC RESIST +27%",
+      "bbox": [
+       650,
+       878,
+       940,
+       911
+      ]
+     },
+     {
+      "template": "Cannot Be Frozen",
+      "values": [],
+      "text": "CANNET BE FREZEN",
+      "bbox": [
+       652,
+       912,
+       938,
+       940
+      ]
+     },
+     {
+      "template": "Requirements %+d%%",
+      "values": [
+       "-30"
+      ],
+      "text": "REQUREMENTS -30%",
+      "bbox": [
+       637,
+       944,
+       952,
+       975
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HERAZEN'S SPLENDE R",
+      "bbox": [
+       640,
+       1008,
+       952,
+       1036
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HE RAZEN'S SECRETS",
+      "bbox": [
+       651,
+       1039,
+       940,
+       1070
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HERAZEN'S LEGACY",
+      "bbox": [
+       658,
+       1072,
+       931,
+       1100
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HE RAZEN'S HELD",
+      "bbox": [
+       672,
+       1104,
+       918,
+       1132
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HE RAZON'S DEMNE N",
+      "bbox": [
+       634,
+       1135,
+       954,
+       1166
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HERAZON'S CEUNTENANCE",
+      "bbox": [
+       606,
+       1168,
+       984,
+       1196
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL LEFT CLICK TE ME VE TE INVENTDRY",
+      "bbox": [
+       476,
+       1214,
+       1114,
+       1242
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HELD SAIFT TE CEMPARE",
+      "bbox": [
+       614,
+       1245,
+       975,
+       1274
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "HeRAZeN's LEGAcy",
+      "MRReRED Beets",
+      "DEFENSE: 64",
+      "DURABILITY: 17 0F 1 8",
+      "REQUIRED STRENGTH: I5",
+      "REQURED LEveL: 67",
+      "+30% FASTER RuN/WALK",
+      "+14 Te STRENGTH",
+      "+0 Te DEXTERITY",
+      "MAGic RESIST + 27%",
+      "CANNeT BE FReZEN",
+      "REQUREMENTS -30%",
+      "HeRAZeN's SPLENDe R",
+      "He RAZeN's SECRETS",
+      "HeRAZeN's LEGAcY",
+      "He RAZeN's HeLd",
+      "He RAZON's DeMNe N",
+      "HeRAZON's CeuNTENANCE",
+      "CTRL Left CLICK Te Me VE Te INVENTDRY",
+      "HeLD SAIFT Te CemPARE"
+     ],
+     "cleaned lines": [
+      "HERAZEN'S LEGACY",
+      "MRRERED BEETS",
+      "DEFENSE: 64",
+      "DURABILITY: 17 OF 18",
+      "REQUIRED STRENGTH: 15",
+      "REQURED LEVEL: 67",
+      "+30% FASTER RUN/WALK",
+      "+14 TE STRENGTH",
+      "+0 TE DEXTERITY",
+      "MAGIC RESIST +27%",
+      "CANNET BE FREZEN",
+      "REQUREMENTS -30%",
+      "HERAZEN'S SPLENDE R",
+      "HE RAZEN'S SECRETS",
+      "HERAZEN'S LEGACY",
+      "HE RAZEN'S HELD",
+      "HE RAZON'S DEMNE N",
+      "HERAZON'S CEUNTENANCE",
+      "CTRL LEFT CLICK TE ME VE TE INVENTDRY",
+      "HELD SAIFT TE CEMPARE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0059_misc_stash.png": {
+  "split": "test",
+  "seconds": 0.1826134999282658,
+  "tooltips": [
+   {
+    "name": "Destruction",
+    "base": null,
+    "bbox": [
+     450,
+     461,
+     1294,
+     553
+    ],
+    "name_bbox": [
+     608,
+     470,
+     1138,
+     503
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + SHIFT + LEFT CLICK TE MEVE TE HE RADRIC CUBE",
+      "bbox": [
+       459,
+       516,
+       1286,
+       547
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "FESTERING EsSENCE 0F DESTRUCTIO N",
+      "CTRL + SHIFT + Left CLICK Te Meve Te He RADRIC CUBE"
+     ],
+     "cleaned lines": [
+      "FESTERING ESSENCE OF DESTRUCTIO N",
+      "CTRL + SHIFT + LEFT CLICK TE MEVE TE HE RADRIC CUBE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0062_runeword_helm_equipped.png": {
+  "split": "test",
+  "seconds": 0.34319410007447004,
+  "tooltips": [
+   {
+    "name": "Lore",
+    "base": null,
+    "bbox": [
+     1650,
+     429,
+     2237,
+     1010
+    ],
+    "name_bbox": [
+     1907,
+     433,
+     1979,
+     459
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "RTS OL",
+      "bbox": [
+       1911,
+       495,
+       2003,
+       523
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 17",
+      "bbox": [
+       1854,
+       528,
+       2031,
+       560
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 29 OF 35",
+      "bbox": [
+       1784,
+       559,
+       2103,
+       590
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "(BARBARIAN ONLY )",
+      "bbox": [
+       1807,
+       592,
+       2076,
+       620
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 35",
+      "bbox": [
+       1764,
+       624,
+       2121,
+       656
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 27",
+      "bbox": [
+       1794,
+       656,
+       2093,
+       688
+      ]
+     },
+     {
+      "template": "%+d to All Skills",
+      "values": [
+       "+1"
+      ],
+      "text": "+1 TE ALL SKILLS",
+      "bbox": [
+       1819,
+       687,
+       2069,
+       719
+      ]
+     },
+     {
+      "template": "%+d to %s",
+      "values": [
+       "+0",
+       "IREN SKIN (BARBARIAN ONLY)"
+      ],
+      "text": "+0 TE IREN SKIN (BARBARIAN ONLY)",
+      "bbox": [
+       1679,
+       719,
+       2205,
+       750
+      ]
+     },
+     {
+      "template": "%+d to Energy",
+      "values": [
+       "+10"
+      ],
+      "text": "+10 TE ENERGY",
+      "bbox": [
+       1829,
+       752,
+       2059,
+       783
+      ]
+     },
+     {
+      "template": "Lightning Resist %+d%%",
+      "values": [
+       "+30"
+      ],
+      "text": "LGHTNING RESIST +30%",
+      "bbox": [
+       1765,
+       783,
+       2121,
+       811
+      ]
+     },
+     {
+      "template": "Damage Reduced by %d",
+      "values": [
+       "7"
+      ],
+      "text": "DAMAGE REDUCED BY 7",
+      "bbox": [
+       1775,
+       815,
+       2112,
+       848
+      ]
+     },
+     {
+      "template": "%+d to Mana after each Kill",
+      "values": [
+       "+2"
+      ],
+      "text": "+2 TE IANA AFTER EACH KILL",
+      "bbox": [
+       1725,
+       847,
+       2164,
+       878
+      ]
+     },
+     {
+      "template": "%+d to Light Radius",
+      "values": [
+       "+2"
+      ],
+      "text": "+2 TO LIGHT RADIUS",
+      "bbox": [
+       1797,
+       881,
+       2093,
+       909
+      ]
+     },
+     {
+      "template": "Socketed (%d)",
+      "values": [
+       "2"
+      ],
+      "text": "SECKETED (2)",
+      "bbox": [
+       1840,
+       910,
+       2045,
+       943
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHIFT LEFT CLICK TE UNEQUIP",
+      "bbox": [
+       1705,
+       957,
+       2183,
+       990
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "LeRE",
+      "RTS 0L",
+      "DEFENSE: 17",
+      "DuRABILITY: 29 0f 35",
+      "(BARBARIAN 0NLY )",
+      "REQURED STRENGTH: 35",
+      "REQURED LEVEL: 27",
+      "+1 Te ALL SKILLS",
+      "+0 Te IReN SKIN (BARBARIAN 0NLY)",
+      "+I0 Te ENERGY",
+      "LGHTNING RESIST + 30%",
+      "DAMAGE REDUCED BY 7",
+      "+2 Te IANA AFTER EACH KILL",
+      "+2 T0 LIGHt RADIUS",
+      "SecKETED (2)",
+      "SHIFT LEft CLICK Te UNEQUIP"
+     ],
+     "cleaned lines": [
+      "LERE",
+      "RTS OL",
+      "DEFENSE: 17",
+      "DURABILITY: 29 OF 35",
+      "(BARBARIAN ONLY )",
+      "REQURED STRENGTH: 35",
+      "REQURED LEVEL: 27",
+      "+1 TE ALL SKILLS",
+      "+0 TE IREN SKIN (BARBARIAN ONLY)",
+      "+10 TE ENERGY",
+      "LGHTNING RESIST +30%",
+      "DAMAGE REDUCED BY 7",
+      "+2 TE IANA AFTER EACH KILL",
+      "+2 TO LIGHT RADIUS",
+      "SECKETED (2)",
+      "SHIFT LEFT CLICK TE UNEQUIP"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0067_neg_emptyinv.png": {
+  "split": "test",
+  "seconds": 0.04201860004104674,
+  "tooltips": []
+ },
+ "0069_normal_weapon_inventory.png": {
+  "split": "test",
+  "seconds": 0.344416500069201,
+  "tooltips": [
+   {
+    "name": null,
+    "base": null,
+    "bbox": [
+     1752,
+     301,
+     2352,
+     733
+    ],
+    "name_bbox": [
+     1752,
+     301,
+     2352,
+     733
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "TALTALTAL",
+      "bbox": [
+       1981,
+       331,
+       2151,
+       357
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "NE-HAND DAMAGE: I TE 24",
+      "bbox": [
+       1877,
+       362,
+       2275,
+       391
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 25 OF 30",
+      "bbox": [
+       1901,
+       395,
+       2227,
+       423
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED DEXTERITY: 35",
+      "bbox": [
+       1878,
+       426,
+       2249,
+       459
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 41",
+      "bbox": [
+       1886,
+       458,
+       2239,
+       490
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 17",
+      "bbox": [
+       1916,
+       490,
+       2211,
+       522
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "MACE CLASS FAST ATTACK SPEED",
+      "bbox": [
+       1814,
+       522,
+       2313,
+       554
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "226 PEISEN DAMAGE 0 VE R 5 SECE NDS",
+      "bbox": [
+       1803,
+       555,
+       2345,
+       583
+      ]
+     },
+     {
+      "template": "%+d%% Damage to Undead",
+      "values": [
+       "50"
+      ],
+      "text": "50% DAMAGE TE UNDEAD",
+      "bbox": [
+       1883,
+       586,
+       2263,
+       616
+      ]
+     },
+     {
+      "template": "Socketed (%d)",
+      "values": [
+       "3"
+      ],
+      "text": "SECKETED (3)",
+      "bbox": [
+       1960,
+       617,
+       2165,
+       649
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SAIFT LEFT CLICK TE EQUIP",
+      "bbox": [
+       1846,
+       663,
+       2281,
+       696
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HELD SAIFT TE CEMPARE",
+      "bbox": [
+       1882,
+       696,
+       2245,
+       726
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "TALTALTAL",
+      "NE-HAND DAMAGE: I Te 24",
+      "DURABILITY: 25 0f 30",
+      "REQURED DEXTERITY: 35",
+      "REQURED STRENGTH: 41",
+      "REQURED LEVEL: 17",
+      "MAcE CLASS FAST ATTACK SPEED",
+      "226 PeISeN DAMAGE 0 VE R 5  SECe NDS",
+      "5 0% DAMAGE Te UNDEAD",
+      "SecKETED (3)",
+      "SAIFT LEFt CLICK Te EQUIP",
+      "HeLD SAIFT Te CemPARE"
+     ],
+     "cleaned lines": [
+      "TALTALTAL",
+      "NE-HAND DAMAGE: I TE 24",
+      "DURABILITY: 25 OF 30",
+      "REQURED DEXTERITY: 35",
+      "REQURED STRENGTH: 41",
+      "REQURED LEVEL: 17",
+      "MACE CLASS FAST ATTACK SPEED",
+      "226 PEISEN DAMAGE 0 VE R 5 SECE NDS",
+      "50% DAMAGE TE UNDEAD",
+      "SECKETED (3)",
+      "SAIFT LEFT CLICK TE EQUIP",
+      "HELD SAIFT TE CEMPARE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0072_neg_map.png": {
+  "split": "test",
+  "seconds": 0.0445123000536114,
+  "tooltips": []
+ },
+ "0074_jewel_inventory.png": {
+  "split": "test",
+  "seconds": 0.3091607999522239,
+  "tooltips": [
+   {
+    "name": null,
+    "base": null,
+    "bbox": [
+     1790,
+     604,
+     2396,
+     792
+    ],
+    "name_bbox": [
+     1790,
+     604,
+     2396,
+     792
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "CHE STNUT EWEL OF FREED 0 M",
+      "bbox": [
+       1876,
+       614,
+       2308,
+       644
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CAN BE INSERTE D INTO SECKETED ITEMS",
+      "bbox": [
+       1802,
+       645,
+       2386,
+       676
+      ]
+     },
+     {
+      "template": "%+d Maximum Stamina",
+      "values": [
+       "+13"
+      ],
+      "text": "+13 MAXIMUM STAMINA",
+      "bbox": [
+       1920,
+       677,
+       2269,
+       708
+      ]
+     },
+     {
+      "template": "Requirements %+d%%",
+      "values": [
+       "15"
+      ],
+      "text": "REQUREMENTS - 15%",
+      "bbox": [
+       1942,
+       710,
+       2244,
+       742
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + LEFT CLICK TE DRE P",
+      "bbox": [
+       1889,
+       754,
+       2299,
+       786
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "CHE STNUT EWEL 0F FREED 0 M",
+      "CAN BE INSERTE D INTO SecKETED ITems",
+      "+13 MAximum STAMINA",
+      "REQUREMENTS - 15 %",
+      "CTRL + Left CLICK Te DRe P"
+     ],
+     "cleaned lines": [
+      "CHE STNUT EWEL OF FREED 0 M",
+      "CAN BE INSERTE D INTO SECKETED ITEMS",
+      "+13 MAXIMUM STAMINA",
+      "REQUREMENTS - 15%",
+      "CTRL + LEFT CLICK TE DRE P"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0078_normal_belt_equipped.png": {
+  "split": "test",
+  "seconds": 0.3307490998413414,
+  "tooltips": [
+   {
+    "name": "Supe Rio R Sash",
+    "base": "Sash",
+    "bbox": [
+     1610,
+     436,
+     2250,
+     773
+    ],
+    "name_bbox": [
+     1835,
+     445,
+     2052,
+     476
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 3",
+      "bbox": [
+       1862,
+       478,
+       2024,
+       508
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "BELT SIZE: +4 SLETS",
+      "bbox": [
+       1796,
+       508,
+       2094,
+       540
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 3 OF 12",
+      "bbox": [
+       1796,
+       542,
+       2092,
+       570
+      ]
+     },
+     {
+      "template": "%+d%% Enhanced Defense",
+      "values": [
+       "+13"
+      ],
+      "text": "+13% ENHANCED DEFENSE",
+      "bbox": [
+       1756,
+       573,
+       2130,
+       604
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHIFT + LEFT CLICK TE UNEQUIP",
+      "bbox": [
+       1706,
+       618,
+       2183,
+       652
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "SUPE RIO R SASH",
+      "DEFENSE: 3",
+      "BELT SIzE: +4 SLeTS",
+      "DURABILITY: 3 0f 12",
+      "+13% ENHANCED DeFENSE",
+      "SHIFT + LEFt CLICK Te UNEQUIP"
+     ],
+     "cleaned lines": [
+      "SUPE RIO R SASH",
+      "DEFENSE: 3",
+      "BELT SIZE: +4 SLETS",
+      "DURABILITY: 3 OF 12",
+      "+13% ENHANCED DEFENSE",
+      "SHIFT + LEFT CLICK TE UNEQUIP"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0082_neg_skilltree.png": {
+  "split": "test",
+  "seconds": 0.27140259998850524,
+  "tooltips": [
+   {
+    "name": null,
+    "base": null,
+    "bbox": [
+     1438,
+     776,
+     2404,
+     981
+    ],
+    "name_bbox": [
+     1438,
+     776,
+     2404,
+     981
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "TELEPE RT",
+      "bbox": [
+       1849,
+       784,
+       1993,
+       818
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "INSTANTLY ME VE S TE A DE STINATI6 N WTHIN YEUR LIN E 0 F STGHT",
+      "bbox": [
+       1450,
+       822,
+       2393,
+       844
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 18",
+      "bbox": [
+       1774,
+       849,
+       2068,
+       881
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "FIRST LEVEL",
+      "bbox": [
+       1835,
+       914,
+       2010,
+       940
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "MANA CEST: 24",
+      "bbox": [
+       1808,
+       945,
+       2034,
+       972
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "TELEPe RT",
+      "INSTANTLY Me VE S Te A DE STINATI6 N WTHIN YeUR LIN E 0 F STGHT",
+      "REQURED LEvEL: I 8",
+      "FiRsT LEvEL",
+      "MANA Cest: 24"
+     ],
+     "cleaned lines": [
+      "TELEPE RT",
+      "INSTANTLY ME VE S TE A DE STINATI6 N WTHIN YEUR LIN E 0 F STGHT",
+      "REQURED LEVEL: 18",
+      "FIRST LEVEL",
+      "MANA CEST: 24"
+     ]
+    },
+    "rejected": true
+   }
+  ]
+ },
+ "0083_gem_stash.png": {
+  "split": "test",
+  "seconds": 0.38115220004692674,
+  "tooltips": [
+   {
+    "name": "Chipped Amethyst",
+    "base": null,
+    "bbox": [
+     158,
+     186,
+     816,
+     502
+    ],
+    "name_bbox": [
+     348,
+     197,
+     627,
+     225
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "CAN BE INSERTED INTO SECKETED ITEMS",
+      "bbox": [
+       196,
+       228,
+       780,
+       259
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "WEAPO NS: +40 TE ATTACK RATIN G",
+      "bbox": [
+       234,
+       291,
+       741,
+       323
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "ARME R: +3 TO STRENGTH",
+      "bbox": [
+       306,
+       324,
+       670,
+       355
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HELMS: +3 TE STREN GTH",
+      "bbox": [
+       310,
+       356,
+       664,
+       387
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHIELDS: +8 DEFENSE",
+      "bbox": [
+       334,
+       388,
+       640,
+       419
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + LEFT CLICK TE ME V E TO INVENTE RY",
+      "bbox": [
+       166,
+       465,
+       806,
+       497
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "CHIPPED AmETHYST",
+      "CAN BE INSERTED INTO SecKETED ITEms",
+      "WEAPO Ns: +40 Te ATTAcK RATIN G",
+      "ARMe R: + 3 T0 STRENGTH",
+      "HeLms: +3 Te STREN GTH",
+      "SHIELDS: + 8 DEFENSE",
+      "CTRL + Left CLICK Te Me v E T0 INVENTe RY"
+     ],
+     "cleaned lines": [
+      "CHIPPED AMETHYST",
+      "CAN BE INSERTED INTO SECKETED ITEMS",
+      "WEAPO NS: +40 TE ATTACK RATIN G",
+      "ARME R: +3 TO STRENGTH",
+      "HELMS: +3 TE STREN GTH",
+      "SHIELDS: +8 DEFENSE",
+      "CTRL + LEFT CLICK TE ME V E TO INVENTE RY"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0087_rare_belt_equipped.png": {
+  "split": "test",
+  "seconds": 0.37481940002180636,
+  "tooltips": [
+   {
+    "name": "Ce Rpse Fringe",
+    "base": "Sash",
+    "bbox": [
+     1660,
+     290,
+     2229,
+     656
+    ],
+    "name_bbox": [
+     1837,
+     302,
+     2052,
+     327
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 3",
+      "bbox": [
+       1863,
+       365,
+       2026,
+       395
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "BELT SIZE: +4 SLETS",
+      "bbox": [
+       1795,
+       396,
+       2094,
+       427
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 6 OF 12",
+      "bbox": [
+       1796,
+       429,
+       2092,
+       457
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED LEVEL: 3",
+      "bbox": [
+       1805,
+       461,
+       2084,
+       492
+      ]
+     },
+     {
+      "template": "%+d%% Enhanced Defense",
+      "values": [
+       "+28"
+      ],
+      "text": "+28% ENHANCED DEFENSE",
+      "bbox": [
+       1756,
+       491,
+       2134,
+       523
+      ]
+     },
+     {
+      "template": "%+d to Strength",
+      "values": [],
+      "text": "+ TO STRENGTH",
+      "bbox": [
+       1826,
+       524,
+       2062,
+       555
+      ]
+     },
+     {
+      "template": "%+d to Life",
+      "values": [
+       "+4"
+      ],
+      "text": "+4 TE LIFE",
+      "bbox": [
+       1866,
+       557,
+       2022,
+       583
+      ]
+     },
+     {
+      "template": "Fire Resist %+d%%",
+      "values": [
+       "+5"
+      ],
+      "text": "FIRE RESIST +5%",
+      "bbox": [
+       1824,
+       588,
+       2066,
+       618
+      ]
+     },
+     {
+      "template": "Repairs %d durability per second",
+      "values": [
+       "33"
+      ],
+      "text": "REPAIRS L DURABILITY IN 33 SECONDS",
+      "bbox": [
+       1677,
+       621,
+       2212,
+       648
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "Ce RPSE FRINGE",
+      "SASH",
+      "DEFENSE: 3",
+      "BELT SIZE: +4 SLetS",
+      "DURABILITY: 6 0f 12",
+      "REQUIRED LEVEL: 3",
+      "+28 % ENHANCED DEFENSE",
+      "+ T0 STRENGTH",
+      "+4 Te Life",
+      "FIRE RESisT + 5 %",
+      "REPAIRS L DURABILITY IN 33 SECONDS"
+     ],
+     "cleaned lines": [
+      "CE RPSE FRINGE",
+      "SASH",
+      "DEFENSE: 3",
+      "BELT SIZE: +4 SLETS",
+      "DURABILITY: 6 OF 12",
+      "REQUIRED LEVEL: 3",
+      "+28% ENHANCED DEFENSE",
+      "+ TO STRENGTH",
+      "+4 TE LIFE",
+      "FIRE RESIST +5%",
+      "REPAIRS L DURABILITY IN 33 SECONDS"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0090_normal_helm_equipped.png": {
+  "split": "test",
+  "seconds": 0.34712789999321103,
+  "tooltips": [
+   {
+    "name": "Skull Cap",
+    "base": "Skull Cap",
+    "bbox": [
+     1610,
+     513,
+     2250,
+     792
+    ],
+    "name_bbox": [
+     1870,
+     518,
+     2024,
+     546
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 8",
+      "bbox": [
+       1864,
+       550,
+       2026,
+       581
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 9 OF 18",
+      "bbox": [
+       1798,
+       582,
+       2094,
+       610
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 15",
+      "bbox": [
+       1770,
+       613,
+       2122,
+       646
+      ]
+     },
+     {
+      "template": "Socketed (%d)",
+      "values": [],
+      "text": "SECKETED (I)",
+      "bbox": [
+       1846,
+       645,
+       2042,
+       676
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHIFT + LEFT CLICK TG EQUP",
+      "bbox": [
+       1730,
+       692,
+       2163,
+       724
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + LEFT CLICK TE DRE P",
+      "bbox": [
+       1740,
+       724,
+       2152,
+       754
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HE LD SHIFT TE CEMPARE",
+      "bbox": [
+       1764,
+       755,
+       2126,
+       786
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "SKULL CAP",
+      "DefeNSE: 8",
+      "DURABILITY: 9 0F I 8",
+      "REQURED STRENGTH: 15",
+      "SecKETED (I)",
+      "SHIFT + Left CLICK TG EqUP",
+      "CTRL + LEft CLICK Te DRe P",
+      "He LD SHIFT Te CemPARE"
+     ],
+     "cleaned lines": [
+      "SKULL CAP",
+      "DEFENSE: 8",
+      "DURABILITY: 9 OF 18",
+      "REQURED STRENGTH: 15",
+      "SECKETED (I)",
+      "SHIFT + LEFT CLICK TG EQUP",
+      "CTRL + LEFT CLICK TE DRE P",
+      "HE LD SHIFT TE CEMPARE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0096_magic_charm_stash.png": {
+  "split": "test",
+  "seconds": 0.2700235000811517,
+  "tooltips": [
+   {
+    "name": "Large Charm 0 F Strength",
+    "base": "Large Charm",
+    "bbox": [
+     317,
+     432,
+     980,
+     621
+    ],
+    "name_bbox": [
+     447,
+     441,
+     848,
+     472
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "KEEP IN INVENTG RY TE GAIN BENU S",
+      "bbox": [
+       386,
+       472,
+       910,
+       504
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 2",
+      "bbox": [
+       509,
+       506,
+       786,
+       536
+      ]
+     },
+     {
+      "template": "%+d to Strength",
+      "values": [
+       "+2"
+      ],
+      "text": "+2 TO STRENGTH",
+      "bbox": [
+       528,
+       537,
+       768,
+       568
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + LEFT CLICK TE ME V E TD IN VENTO RY",
+      "bbox": [
+       328,
+       584,
+       966,
+       612
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "LARGE CHARM 0 F STRENGTH",
+      "KEEP IN INVENTG RY Te GAIN BeNU S",
+      "REQURED LEVEL: 2",
+      "+2 T0 STRENGTH",
+      "CTRL + LEft CLICK Te Me v E Td IN VENTO RY"
+     ],
+     "cleaned lines": [
+      "LARGE CHARM 0 F STRENGTH",
+      "KEEP IN INVENTG RY TE GAIN BENU S",
+      "REQURED LEVEL: 2",
+      "+2 TO STRENGTH",
+      "CTRL + LEFT CLICK TE ME V E TD IN VENTO RY"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0099_magic_helm_inventory.png": {
+  "split": "test",
+  "seconds": 0.42463450017385185,
+  "tooltips": [
+   {
+    "name": "Hawk Helm Of Remedy",
+    "base": "Hawk Helm",
+    "bbox": [
+     1814,
+     352,
+     2312,
+     733
+    ],
+    "name_bbox": [
+     1892,
+     394,
+     2238,
+     425
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 7",
+      "bbox": [
+       1982,
+       426,
+       2144,
+       458
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: H OF 20",
+      "bbox": [
+       1906,
+       458,
+       2222,
+       488
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "(DRUD ONLY)",
+      "bbox": [
+       1962,
+       490,
+       2166,
+       520
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 20",
+      "bbox": [
+       1883,
+       522,
+       2246,
+       554
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 6",
+      "bbox": [
+       1926,
+       555,
+       2204,
+       586
+      ]
+     },
+     {
+      "template": "%+d to %s",
+      "values": [
+       "+2",
+       "WEREBEAR (DRUID ONLY)"
+      ],
+      "text": "+2 TE WEREBEAR (DRUID ONLY)",
+      "bbox": [
+       1830,
+       586,
+       2298,
+       618
+      ]
+     },
+     {
+      "template": "Poison Length Reduced by %d%%",
+      "values": [
+       "25"
+      ],
+      "text": "PESE N LENGTH REDUCED BY 25%",
+      "bbox": [
+       1823,
+       619,
+       2307,
+       646
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + LEFT CLICK TE SELL",
+      "bbox": [
+       1864,
+       664,
+       2266,
+       694
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HE LP SHTFT TE CE MPARE",
+      "bbox": [
+       1884,
+       696,
+       2244,
+       725
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "SeLL VALUE: 16 8 0",
+      "HAWK HELM 0f Remedy",
+      "DEFENSE: 7",
+      "DURABILITY: H 0F 20",
+      "(DRUD 0NLY)",
+      "REQURED STRENGTH: 20",
+      "REQURED LEVEL: 6",
+      "+2 Te WEREBEAR (DRUID 0NLY)",
+      "Pese N LENGTH REDUcED BY 2 5 %",
+      "CTRL + Left CLICK Te SELL",
+      "He Lp ShTFT Te Ce MPARE"
+     ],
+     "cleaned lines": [
+      "SELL VALUE: 1680",
+      "HAWK HELM OF REMEDY",
+      "DEFENSE: 7",
+      "DURABILITY: H OF 20",
+      "(DRUD ONLY)",
+      "REQURED STRENGTH: 20",
+      "REQURED LEVEL: 6",
+      "+2 TE WEREBEAR (DRUID ONLY)",
+      "PESE N LENGTH REDUCED BY 25%",
+      "CTRL + LEFT CLICK TE SELL",
+      "HE LP SHTFT TE CE MPARE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0103_rare_weapon_inventory.png": {
+  "split": "test",
+  "seconds": 0.3569535000715405,
+  "tooltips": [
+   {
+    "name": "Demon Splitter",
+    "base": "Axe",
+    "bbox": [
+     1588,
+     256,
+     2160,
+     733
+    ],
+    "name_bbox": [
+     1763,
+     265,
+     2010,
+     293
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "NE-HAND DAMAGE: 4 TE 18",
+      "bbox": [
+       1701,
+       330,
+       2099,
+       360
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 14 OF 24",
+      "bbox": [
+       1731,
+       362,
+       2047,
+       392
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED STRENGTH: 32",
+      "bbox": [
+       1708,
+       394,
+       2067,
+       425
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 8",
+      "bbox": [
+       1746,
+       427,
+       2027,
+       457
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "AXE CLASS NE RMAL ATTACK SPEED",
+      "bbox": [
+       1623,
+       458,
+       2151,
+       486
+      ]
+     },
+     {
+      "template": "%+d to Maximum Damage",
+      "values": [
+       "+7"
+      ],
+      "text": "+7 TE MAXIMUM DAMAGE",
+      "bbox": [
+       1699,
+       489,
+       2073,
+       521
+      ]
+     },
+     {
+      "template": "%+d to Attack Rating",
+      "values": [
+       "+51"
+      ],
+      "text": "+51 TE ATTACK RATING",
+      "bbox": [
+       1717,
+       522,
+       2057,
+       551
+      ]
+     },
+     {
+      "template": "Knockback",
+      "values": [],
+      "text": "KNECKBACK",
+      "bbox": [
+       1805,
+       554,
+       1971,
+       582
+      ]
+     },
+     {
+      "template": "Fire Resist %+d%%",
+      "values": [
+       "+10"
+      ],
+      "text": "FIRE RESIST +10%",
+      "bbox": [
+       1755,
+       586,
+       2017,
+       614
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHIFT LEFT CLICK T EQUIP",
+      "bbox": [
+       1667,
+       631,
+       2103,
+       665
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL LEFT CLICK TE DRE P",
+      "bbox": [
+       1681,
+       664,
+       2093,
+       692
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HELD SHIFT TE CEMPARE",
+      "bbox": [
+       1705,
+       696,
+       2066,
+       724
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "DEMeN SPLITTER",
+      "Axe",
+      "NE-HAND DAMAGE: 4 Te 18",
+      "DURABILITY: 14 0F 24",
+      "REQUIRED STRENGTH: 32",
+      "REQURED LEvel: 8",
+      "AxE CLASS Ne RMAL ATTACK SPEED",
+      "+7 Te MAXIMUM DAMAGE",
+      "+51 Te ATTAcK RATING",
+      "KNecKBACK",
+      "FIRE RESIST +10%",
+      "SHIFT LEFT CLICK T EQUIP",
+      "CTRL LeFt CLICK Te DRe P",
+      "HeLD SHIFT Te CemPARE"
+     ],
+     "cleaned lines": [
+      "DEMEN SPLITTER",
+      "AXE",
+      "NE-HAND DAMAGE: 4 TE 18",
+      "DURABILITY: 14 OF 24",
+      "REQUIRED STRENGTH: 32",
+      "REQURED LEVEL: 8",
+      "AXE CLASS NE RMAL ATTACK SPEED",
+      "+7 TE MAXIMUM DAMAGE",
+      "+51 TE ATTACK RATING",
+      "KNECKBACK",
+      "FIRE RESIST +10%",
+      "SHIFT LEFT CLICK T EQUIP",
+      "CTRL LEFT CLICK TE DRE P",
+      "HELD SHIFT TE CEMPARE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0106_rare_boots_equipped.png": {
+  "split": "test",
+  "seconds": 0.2821086999028921,
+  "tooltips": [
+   {
+    "name": "Brimstone Trample",
+    "base": "Heavy Boots",
+    "bbox": [
+     1848,
+     185,
+     2404,
+     600
+    ],
+    "name_bbox": [
+     1973,
+     195,
+     2275,
+     223
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 6",
+      "bbox": [
+       2042,
+       260,
+       2207,
+       290
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 14 OF 14",
+      "bbox": [
+       1971,
+       291,
+       2281,
+       321
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED STRENGTH: 18",
+      "bbox": [
+       1948,
+       323,
+       2303,
+       354
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 5",
+      "bbox": [
+       1984,
+       355,
+       2265,
+       386
+      ]
+     },
+     {
+      "template": "%+d%% Faster Hit Recovery",
+      "values": [
+       "10"
+      ],
+      "text": "10% FASTER HIT RECEVERY",
+      "bbox": [
+       1937,
+       387,
+       2331,
+       417
+      ]
+     },
+     {
+      "template": "Heal Stamina Plus %d%%",
+      "values": [
+       "25"
+      ],
+      "text": "HEAL STAMINA PLUS 25%",
+      "bbox": [
+       1943,
+       419,
+       2307,
+       449
+      ]
+     },
+     {
+      "template": "Lightning Resist %+d%%",
+      "values": [
+       "+6"
+      ],
+      "text": "LGHTNING RESIST +6%",
+      "bbox": [
+       1959,
+       451,
+       2291,
+       479
+      ]
+     },
+     {
+      "template": "Poison Length Reduced by %d%%",
+      "values": [
+       "25"
+      ],
+      "text": "PEISEN LENGTH REDUCED BY 25%",
+      "bbox": [
+       1882,
+       482,
+       2369,
+       513
+      ]
+     },
+     {
+      "template": "Repairs %d durability per second",
+      "values": [
+       "33"
+      ],
+      "text": "REPAIRS DURABILITY IN 33 SECANDS",
+      "bbox": [
+       1857,
+       515,
+       2395,
+       543
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SAIFT LEFT CLICK TE UNEQUIP",
+      "bbox": [
+       1885,
+       560,
+       2365,
+       593
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "BRIMSTeNE TRAMPLE",
+      "HEAvY Beets",
+      "DEFENSE: 6",
+      "DURABILITY: 14 0F 14",
+      "REQUIRED STRENGTH: 18",
+      "REQURED LEVEL: 5",
+      "10% FASTER Hit REcevERY",
+      "HEAL STAMINA PLUS 25 %",
+      "LGHTNING RESIST + 6 %",
+      "PeiseN LENGth REDUCED BY 2 5 %",
+      "REPAIRS DURABILITY IN 33 SECANDS",
+      "SAIFT LEft CLICK Te UNEQUIP"
+     ],
+     "cleaned lines": [
+      "BRIMSTENE TRAMPLE",
+      "HEAVY BEETS",
+      "DEFENSE: 6",
+      "DURABILITY: 14 OF 14",
+      "REQUIRED STRENGTH: 18",
+      "REQURED LEVEL: 5",
+      "10% FASTER HIT RECEVERY",
+      "HEAL STAMINA PLUS 25%",
+      "LGHTNING RESIST +6%",
+      "PEISEN LENGTH REDUCED BY 25%",
+      "REPAIRS DURABILITY IN 33 SECANDS",
+      "SAIFT LEFT CLICK TE UNEQUIP"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0109_crafted_amulet_inventory.png": {
+  "split": "test",
+  "seconds": 0.3700846000574529,
+  "tooltips": [
+   {
+    "name": "Rune Necklace",
+    "base": "Amulet",
+    "bbox": [
+     1592,
+     348,
+     2238,
+     792
+    ],
+    "name_bbox": [
+     1799,
+     357,
+     2031,
+     387
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 49",
+      "bbox": [
+       1766,
+       421,
+       2063,
+       453
+      ]
+     },
+     {
+      "template": "%d%% Chance to cast level %d %s when struck",
+      "values": [
+       "5",
+       "4",
+       "FRAST NEVA"
+      ],
+      "text": "5% CHANCE TE CAST LEVEL 4 FRAST NEVA WHEN STRUCK",
+      "bbox": [
+       1509,
+       453,
+       2323,
+       482
+      ]
+     },
+     {
+      "template": "%+d to Assassin Skill Levels",
+      "values": [
+       "+1"
+      ],
+      "text": "+1 TE ASSASSIN SKILL LEVELS",
+      "bbox": [
+       1707,
+       485,
+       2125,
+       515
+      ]
+     },
+     {
+      "template": "%+d%% Faster Cast Rate",
+      "values": [
+       "+0"
+      ],
+      "text": "+0% FASTER CAST RATE",
+      "bbox": [
+       1735,
+       517,
+       2097,
+       547
+      ]
+     },
+     {
+      "template": "Hit Causes Monster to Flee %+d%%",
+      "values": [],
+      "text": "HIT CAUSES MENSTER TE FLEE +J J %",
+      "bbox": [
+       1655,
+       549,
+       2175,
+       579
+      ]
+     },
+     {
+      "template": "Fire Resist %+d%%",
+      "values": [
+       "+33"
+      ],
+      "text": "FIRE RESIST +33%",
+      "bbox": [
+       1785,
+       580,
+       2045,
+       611
+      ]
+     },
+     {
+      "template": "Poison Resist %+d%%",
+      "values": [
+       "+30"
+      ],
+      "text": "PESE N RESIST +30%",
+      "bbox": [
+       1761,
+       613,
+       2071,
+       643
+      ]
+     },
+     {
+      "template": "Attacker Takes Damage of %d",
+      "values": [
+       "9"
+      ],
+      "text": "ATTACKER TAKES DAMAGE OF 9",
+      "bbox": [
+       1690,
+       642,
+       2141,
+       678
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL SHIFT LEFT CLICK TE MEVE TE HE RADRIC CUBE",
+      "bbox": [
+       1500,
+       690,
+       2329,
+       723
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHIFT LEFT CLICK TE EQUIP",
+      "bbox": [
+       1698,
+       721,
+       2134,
+       758
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HELD SHIFT TE CEMPARE",
+      "bbox": [
+       1734,
+       754,
+       2097,
+       787
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "RuNE NEcKLACE",
+      "AMuLEt",
+      "REQURED LEVEL: 49",
+      "5 % CHANCE Te CAST LEVEL 4 FRAST NeVA WHEN STRUCK",
+      "+1 Te AssASSIN SKILL LEVELS",
+      "+0% FASTER CAST RATE",
+      "Hit CAUSES MeNSTER Te FLEE +J J %",
+      "FIRE RESIST + 33%",
+      "Pese N ReSisT +30%",
+      "ATTACKER TAKES DAMAGE 0F 9",
+      "CTRL ShiFT LEFT CLICK Te MevE Te He RADRIC CuBE",
+      "Shift Left CLICK Te EQUIP",
+      "HeLD SHiFT Te CemPARE"
+     ],
+     "cleaned lines": [
+      "RUNE NECKLACE",
+      "AMULET",
+      "REQURED LEVEL: 49",
+      "5% CHANCE TE CAST LEVEL 4 FRAST NEVA WHEN STRUCK",
+      "+1 TE ASSASSIN SKILL LEVELS",
+      "+0% FASTER CAST RATE",
+      "HIT CAUSES MENSTER TE FLEE +J J %",
+      "FIRE RESIST +33%",
+      "PESE N RESIST +30%",
+      "ATTACKER TAKES DAMAGE OF 9",
+      "CTRL SHIFT LEFT CLICK TE MEVE TE HE RADRIC CUBE",
+      "SHIFT LEFT CLICK TE EQUIP",
+      "HELD SHIFT TE CEMPARE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0113_gem_stash.png": {
+  "split": "test",
+  "seconds": 0.4868306000716984,
+  "tooltips": [
+   {
+    "name": "Perfect Diamond",
+    "base": null,
+    "bbox": [
+     318,
+     129,
+     976,
+     513
+    ],
+    "name_bbox": [
+     514,
+     166,
+     780,
+     194
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "CAN BE INSERTED INTE SECKETED ITEMS",
+      "bbox": [
+       356,
+       196,
+       940,
+       228
+      ]
+     },
+     {
+      "template": "%+d%% Damage to Undead",
+      "values": [
+       "+68"
+      ],
+      "text": "WEAPONS: +68% DAMAGE TE UNDEAD",
+      "bbox": [
+       376,
+       261,
+       921,
+       290
+      ]
+     },
+     {
+      "template": "%+d to Attack Rating",
+      "values": [
+       "+100"
+      ],
+      "text": "ARMER: +100 TE ATTACK RATING",
+      "bbox": [
+       402,
+       293,
+       895,
+       320
+      ]
+     },
+     {
+      "template": "%+d to Attack Rating",
+      "values": [
+       "+100"
+      ],
+      "text": "HELMS: +100 TE ATTACK RATIN G",
+      "bbox": [
+       404,
+       324,
+       889,
+       356
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHIELDS: ALL RESISTANCES +19",
+      "bbox": [
+       426,
+       356,
+       868,
+       387
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED LEVEL: 18",
+      "bbox": [
+       502,
+       420,
+       794,
+       453
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + LEFT CLICK TG MLE VE TO INVENTO RY",
+      "bbox": [
+       329,
+       467,
+       968,
+       497
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "PeRFECT DIAMeND",
+      "CAN BE INSERTED INTe SecKETED ITEms",
+      "WeAPONs: +68 % DAMAGE Te UNDEAD",
+      "ARmeR: +100 Te ATTAcK RATING",
+      "HeLms: +100 Te ATTAcK RATIN G",
+      "SHIELDS: ALL RESISTANCES +19",
+      "REqUIRED LEVeL: 18",
+      "CTRL + Left CLICK TG Mle vE T0 INVENTO RY"
+     ],
+     "cleaned lines": [
+      "PERFECT DIAMEND",
+      "CAN BE INSERTED INTE SECKETED ITEMS",
+      "WEAPONS: +68% DAMAGE TE UNDEAD",
+      "ARMER: +100 TE ATTACK RATING",
+      "HELMS: +100 TE ATTACK RATIN G",
+      "SHIELDS: ALL RESISTANCES +19",
+      "REQUIRED LEVEL: 18",
+      "CTRL + LEFT CLICK TG MLE VE TO INVENTO RY"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0116_magic_chest_inventory.png": {
+  "split": "test",
+  "seconds": 0.37998099997639656,
+  "tooltips": [
+   {
+    "name": null,
+    "base": null,
+    "bbox": [
+     1661,
+     417,
+     2112,
+     733
+    ],
+    "name_bbox": [
+     1661,
+     417,
+     2112,
+     733
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "TANGE RINE CHAN MAIL",
+      "bbox": [
+       1712,
+       426,
+       2063,
+       457
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 73",
+      "bbox": [
+       1796,
+       459,
+       1978,
+       490
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 29 OF 45",
+      "bbox": [
+       1728,
+       490,
+       2046,
+       520
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 48",
+      "bbox": [
+       1709,
+       522,
+       2066,
+       555
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 3",
+      "bbox": [
+       1748,
+       555,
+       2026,
+       587
+      ]
+     },
+     {
+      "template": "Lightning Resist %+d%%",
+      "values": [
+       "+5"
+      ],
+      "text": "LIGHTNNG RESIST +5%",
+      "bbox": [
+       1722,
+       587,
+       2052,
+       617
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SAIFT + LEFT CLICK TE EQUIP",
+      "bbox": [
+       1670,
+       630,
+       2104,
+       665
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + LEFT CLICK TE DRE P",
+      "bbox": [
+       1682,
+       663,
+       2093,
+       695
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HE LD SHIFT TE CEM PARE",
+      "bbox": [
+       1706,
+       697,
+       2067,
+       725
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "TANGE RINE CHAN MAIL",
+      "DeFENSE: 73",
+      "DURABILITY: 29 0F 45",
+      "REQURED STRENGTH: 4 8",
+      "REQURED LeVEL: 3",
+      "LIGHTNNG RESiST + 5 %",
+      "SAIFT + Left CLICK Te EQUIP",
+      "CTRL + LEft CLICK Te DRe P",
+      "He LD SHIFT Te CeM PARE"
+     ],
+     "cleaned lines": [
+      "TANGE RINE CHAN MAIL",
+      "DEFENSE: 73",
+      "DURABILITY: 29 OF 45",
+      "REQURED STRENGTH: 48",
+      "REQURED LEVEL: 3",
+      "LIGHTNNG RESIST +5%",
+      "SAIFT + LEFT CLICK TE EQUIP",
+      "CTRL + LEFT CLICK TE DRE P",
+      "HE LD SHIFT TE CEM PARE"
+     ]
+    },
+    "rejected": true
+   }
+  ]
+ },
+ "0119_set_offhand_equipped.png": {
+  "split": "test",
+  "seconds": 0.284853600198403,
+  "tooltips": [
+   {
+    "name": "Cleglaw's Claw",
+    "base": "Small Shield",
+    "bbox": [
+     1894,
+     569,
+     2406,
+     1038
+    ],
+    "name_bbox": [
+     2028,
+     578,
+     2271,
+     610
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 26",
+      "bbox": [
+       2058,
+       642,
+       2243,
+       675
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CHANCE TE BLECK: 25%",
+      "bbox": [
+       1976,
+       674,
+       2325,
+       707
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 13 OF 16",
+      "bbox": [
+       1996,
+       705,
+       2305,
+       736
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 22",
+      "bbox": [
+       1972,
+       738,
+       2331,
+       770
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 4",
+      "bbox": [
+       2010,
+       770,
+       2291,
+       802
+      ]
+     },
+     {
+      "template": "%+d Defense",
+      "values": [
+       "+17"
+      ],
+      "text": "+17 DEFENSE",
+      "bbox": [
+       2057,
+       802,
+       2243,
+       834
+      ]
+     },
+     {
+      "template": "Poison Length Reduced by %d%%",
+      "values": [
+       "75"
+      ],
+      "text": "PESE N LENGTH REDUCED BY 75%",
+      "bbox": [
+       1907,
+       834,
+       2393,
+       865
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CLEGLAW' S BRACE",
+      "bbox": [
+       2025,
+       898,
+       2274,
+       927
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CLEGLAW' S PINCERS",
+      "bbox": [
+       2013,
+       930,
+       2291,
+       960
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CLEGLAW S CLAW",
+      "bbox": [
+       2028,
+       962,
+       2271,
+       994
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CLEGLAW' S TEETH",
+      "bbox": [
+       2019,
+       993,
+       2281,
+       1023
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "CLEGLAw' S CLAW",
+      "SMALL SHIELD",
+      "DEFENSE: 26",
+      "CHANCE Te BLeck: 2 5 %",
+      "DURABILITY: 13 0F 16",
+      "REQURED STRENGTH: 22",
+      "REQURED LEVEL: 4",
+      "+17 DEFENSE",
+      "Pese N LENGTH REDUCED BY 75 %",
+      "CLEGLAw' s BRACE",
+      "CLEGLAw' s PINCERS",
+      "CLEGLAW S CLAW",
+      "CLEGLAW' s TeetH"
+     ],
+     "cleaned lines": [
+      "CLEGLAW' S CLAW",
+      "SMALL SHIELD",
+      "DEFENSE: 26",
+      "CHANCE TE BLECK: 25%",
+      "DURABILITY: 13 OF 16",
+      "REQURED STRENGTH: 22",
+      "REQURED LEVEL: 4",
+      "+17 DEFENSE",
+      "PESE N LENGTH REDUCED BY 75%",
+      "CLEGLAW' S BRACE",
+      "CLEGLAW' S PINCERS",
+      "CLEGLAW S CLAW",
+      "CLEGLAW' S TEETH"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0123_rare_boots_equipped.png": {
+  "split": "test",
+  "seconds": 0.4448185001965612,
+  "tooltips": [
+   {
+    "name": "Pain Slippe Rs",
+    "base": "Heavy Boots",
+    "bbox": [
+     1524,
+     232,
+     2404,
+     598
+    ],
+    "name_bbox": [
+     1862,
+     241,
+     2066,
+     272
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 7",
+      "bbox": [
+       1881,
+       306,
+       2043,
+       336
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 10 OF 14",
+      "bbox": [
+       1804,
+       337,
+       2122,
+       368
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 18",
+      "bbox": [
+       1788,
+       370,
+       2139,
+       401
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 19",
+      "bbox": [
+       1816,
+       402,
+       2110,
+       433
+      ]
+     },
+     {
+      "template": "%d%% Chance to cast level %d %s when struck",
+      "values": [
+       "14",
+       "5",
+       "CHARGED BE LT"
+      ],
+      "text": "14% CHANCE TE CAST LEVEL 5 CHARGED BE LT WHEN STRUCK",
+      "bbox": [
+       1532,
+       433,
+       2394,
+       462
+      ]
+     },
+     {
+      "template": "%+d%% Faster Hit Recovery",
+      "values": [
+       "+10"
+      ],
+      "text": "+10% FASTER HIT RECEVERY",
+      "bbox": [
+       1758,
+       465,
+       2170,
+       496
+      ]
+     },
+     {
+      "template": "%+d%% Enhanced Defense",
+      "values": [
+       "+11"
+      ],
+      "text": "+11% ENHANCED DEFENSE",
+      "bbox": [
+       1779,
+       498,
+       2148,
+       528
+      ]
+     },
+     {
+      "template": "Cold Resist %+d%%",
+      "values": [
+       "+38"
+      ],
+      "text": "CE LD RESTST +38%",
+      "bbox": [
+       1826,
+       529,
+       2098,
+       560
+      ]
+     },
+     {
+      "template": "Fire Resist %+d%%",
+      "values": [
+       "+18"
+      ],
+      "text": "FIRE RESST +18%",
+      "bbox": [
+       1834,
+       562,
+       2092,
+       592
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "PAIN SLIPPE RS",
+      "HeAvY Be 0 TS",
+      "DeFENSE: 7",
+      "DURABILITY: I0 0F 14",
+      "REQURED STRENGTH: I 8",
+      "REQURED LEVEL: 19",
+      "14% CHANCE Te CAST LEVEL 5 CHARGED Be LT WHEN STRUCK",
+      "+I0% FASTER Hit ReceVERY",
+      "+I1% ENHANCED DEFENSE",
+      "Ce LD RESTST + 38 %",
+      "FIRE RESST + I 8 %"
+     ],
+     "cleaned lines": [
+      "PAIN SLIPPE RS",
+      "HEAVY BE 0 TS",
+      "DEFENSE: 7",
+      "DURABILITY: 10 OF 14",
+      "REQURED STRENGTH: 18",
+      "REQURED LEVEL: 19",
+      "14% CHANCE TE CAST LEVEL 5 CHARGED BE LT WHEN STRUCK",
+      "+10% FASTER HIT RECEVERY",
+      "+11% ENHANCED DEFENSE",
+      "CE LD RESTST +38%",
+      "FIRE RESST +18%"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0126_unique_weapon_equipped.png": {
+  "split": "test",
+  "seconds": 0.3347786001395434,
+  "tooltips": [
+   {
+    "name": "Bladebone",
+    "base": "Double Axe",
+    "bbox": [
+     1402,
+     569,
+     2033,
+     1006
+    ],
+    "name_bbox": [
+     1637,
+     579,
+     1799,
+     605
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "NE HAND DAMAGE: 6 TE 17",
+      "bbox": [
+       1533,
+       642,
+       1929,
+       671
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 23 OF 24",
+      "bbox": [
+       1558,
+       674,
+       1881,
+       704
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 43",
+      "bbox": [
+       1540,
+       706,
+       1897,
+       738
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 15",
+      "bbox": [
+       1571,
+       739,
+       1867,
+       767
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "AXE CLASS FAST ATTACK SPEED",
+      "bbox": [
+       1479,
+       770,
+       1957,
+       801
+      ]
+     },
+     {
+      "template": "%+d%% Increased Attack Speed",
+      "values": [
+       "+20"
+      ],
+      "text": "+20% INCREASED ATTACK SPEED",
+      "bbox": [
+       1483,
+       801,
+       1954,
+       833
+      ]
+     },
+     {
+      "template": "%+d%% Enhanced Damage",
+      "values": [
+       "372"
+      ],
+      "text": "372 ENHANCED DAMAGE",
+      "bbox": [
+       1549,
+       834,
+       1904,
+       863
+      ]
+     },
+     {
+      "template": "%+d%% Damage to Undead",
+      "values": [
+       "100"
+      ],
+      "text": "100% DAMAGE TE UNDEAD",
+      "bbox": [
+       1525,
+       866,
+       1927,
+       896
+      ]
+     },
+     {
+      "template": "%+d to Attack Rating against Undead",
+      "values": [
+       "+40"
+      ],
+      "text": "+40 TE ATTACK RATING AGAINST UNDEAD",
+      "bbox": [
+       1413,
+       898,
+       2023,
+       928
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "ADOS 8 - 12 FIRE DAMAGE",
+      "bbox": [
+       1543,
+       931,
+       1893,
+       959
+      ]
+     },
+     {
+      "template": "%+d Defense",
+      "values": [
+       "+20"
+      ],
+      "text": "+20 DEFENSE",
+      "bbox": [
+       1619,
+       961,
+       1817,
+       994
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "BLADEBeNE",
+      "DeUBLE Axe",
+      "NE HAND DAMAGE: 6 Te 17",
+      "DURABILITY: 23 0f 24",
+      "REQURED STRENGTH: 43",
+      "REQURED LEVEL: 15",
+      "Axe CLASS FAST ATTACK SPEED",
+      "+20% INCREASED ATTAcK SPEED",
+      "372 ENHANCED DAMAGE",
+      "100% DAMAGE Te UNDEAD",
+      "+40 Te ATTACK RATING AGAINST UNDEAD",
+      "ADos 8 - 12 FIRE DAMAGE",
+      "+20 DEFENSE"
+     ],
+     "cleaned lines": [
+      "BLADEBENE",
+      "DEUBLE AXE",
+      "NE HAND DAMAGE: 6 TE 17",
+      "DURABILITY: 23 OF 24",
+      "REQURED STRENGTH: 43",
+      "REQURED LEVEL: 15",
+      "AXE CLASS FAST ATTACK SPEED",
+      "+20% INCREASED ATTACK SPEED",
+      "372 ENHANCED DAMAGE",
+      "100% DAMAGE TE UNDEAD",
+      "+40 TE ATTACK RATING AGAINST UNDEAD",
+      "ADOS 8 - 12 FIRE DAMAGE",
+      "+20 DEFENSE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0130_rare_offhand_stash.png": {
+  "split": "test",
+  "seconds": 0.29972700006328523,
+  "tooltips": [
+   {
+    "name": "Pain Shield",
+    "base": "Tower Shield",
+    "bbox": [
+     1661,
+     288,
+     2112,
+     733
+    ],
+    "name_bbox": [
+     1796,
+     298,
+     1976,
+     326
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 25",
+      "bbox": [
+       1793,
+       362,
+       1978,
+       393
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CHANCE TE BLECK: 44%",
+      "bbox": [
+       1712,
+       394,
+       2060,
+       422
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 43 EF 60",
+      "bbox": [
+       1722,
+       422,
+       2051,
+       459
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 75",
+      "bbox": [
+       1707,
+       458,
+       2064,
+       489
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 13",
+      "bbox": [
+       1739,
+       490,
+       2036,
+       521
+      ]
+     },
+     {
+      "template": "Cold Resist %+d%%",
+      "values": [
+       "+24"
+      ],
+      "text": "CELD RESIST +24%",
+      "bbox": [
+       1750,
+       522,
+       2022,
+       550
+      ]
+     },
+     {
+      "template": "Lightning Resist %+d%%",
+      "values": [
+       "+7"
+      ],
+      "text": "LGHTNING RESIST +7%",
+      "bbox": [
+       1719,
+       553,
+       2052,
+       582
+      ]
+     },
+     {
+      "template": "Half Freeze Duration",
+      "values": [],
+      "text": "HALF FREEZE DURATION",
+      "bbox": [
+       1716,
+       586,
+       2058,
+       614
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHIFT LEFT CLICK TE EQUIP",
+      "bbox": [
+       1670,
+       632,
+       2104,
+       665
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL LEFT CLICK TE DRE P",
+      "bbox": [
+       1682,
+       664,
+       2092,
+       692
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HELD SAIFT TE CEMPARE",
+      "bbox": [
+       1706,
+       695,
+       2068,
+       726
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "PAIN  SHIELD",
+      "TewER SHIELD",
+      "DEFENSE: 25",
+      "CHANCE Te BLeck: 44%",
+      "DURABILITY: 43 ef 60",
+      "REQURED STRENGTH: 75",
+      "REQURED LEvEl: 13",
+      "CeLD RESIST +24%",
+      "LGHTNING RESIST + 7%",
+      "HALF FREEZE DURATION",
+      "SHIFT LEFT CLICK Te EQUIP",
+      "CTRL LeFt CLICK Te DRe P",
+      "HeLD SAIFT Te CemPARE"
+     ],
+     "cleaned lines": [
+      "PAIN SHIELD",
+      "TEWER SHIELD",
+      "DEFENSE: 25",
+      "CHANCE TE BLECK: 44%",
+      "DURABILITY: 43 EF 60",
+      "REQURED STRENGTH: 75",
+      "REQURED LEVEL: 13",
+      "CELD RESIST +24%",
+      "LGHTNING RESIST +7%",
+      "HALF FREEZE DURATION",
+      "SHIFT LEFT CLICK TE EQUIP",
+      "CTRL LEFT CLICK TE DRE P",
+      "HELD SAIFT TE CEMPARE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0133_rare_boots_equipped.png": {
+  "split": "test",
+  "seconds": 0.3806994999758899,
+  "tooltips": [
+   {
+    "name": "Ste Rm Blazer",
+    "base": "Demonhide Boots",
+    "bbox": [
+     1525,
+     154,
+     2404,
+     601
+    ],
+    "name_bbox": [
+     1855,
+     164,
+     2069,
+     196
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 50",
+      "bbox": [
+       1869,
+       229,
+       2058,
+       260
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 9 OF 12",
+      "bbox": [
+       1814,
+       261,
+       2112,
+       289
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED STRENGTH: 20",
+      "bbox": [
+       1781,
+       293,
+       2146,
+       324
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 24",
+      "bbox": [
+       1813,
+       325,
+       2114,
+       356
+      ]
+     },
+     {
+      "template": "%d%% Chance to cast level %d %s when struck",
+      "values": [
+       "12",
+       "4",
+       "CHARGED BELT"
+      ],
+      "text": "12% CHANCE TE CAST LEVEL 4 CHARGED BELT WHEN STRUCK",
+      "bbox": [
+       1532,
+       357,
+       2394,
+       385
+      ]
+     },
+     {
+      "template": "%+d%% Enhanced Defense",
+      "values": [
+       "+40"
+      ],
+      "text": "+40% ENHANCED DEFENSE",
+      "bbox": [
+       1770,
+       389,
+       2156,
+       420
+      ]
+     },
+     {
+      "template": "Lightning Resist %+d%%",
+      "values": [
+       "+6"
+      ],
+      "text": "LGHTNING RESIST +6%",
+      "bbox": [
+       1798,
+       421,
+       2128,
+       449
+      ]
+     },
+     {
+      "template": "Poison Resist %+d%%",
+      "values": [
+       "+12"
+      ],
+      "text": "PETSEN RESIST +12%",
+      "bbox": [
+       1816,
+       453,
+       2110,
+       481
+      ]
+     },
+     {
+      "template": "%d%% Better Chance of Getting Magic Items",
+      "values": [
+       "10"
+      ],
+      "text": "10% BETTER CHANCE OF GETTING MAGIC ITEMS",
+      "bbox": [
+       1620,
+       484,
+       2308,
+       513
+      ]
+     },
+     {
+      "template": "Repairs %d durability per second",
+      "values": [
+       "20"
+      ],
+      "text": "REPAIRS DURABILITY IN 20 SECENDS",
+      "bbox": [
+       1692,
+       517,
+       2236,
+       547
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHIFT LEFT CLICK TE UNEQUIP",
+      "bbox": [
+       1722,
+       562,
+       2202,
+       594
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "Ste RM BLAZER",
+      "DEMeNHIDE Beets",
+      "DEFENSE: 5 0",
+      "DuRABILITY: 9 0F 12",
+      "REQUIRED STRENGTH: 20",
+      "REQURED LEVEL: 24",
+      "12% CHANCE Te CAST LEVEL 4 CHARGED BeLT WHEN STRUCK",
+      "+40% ENHANCED DEFENSE",
+      "LGHTNING RESIST + 6 %",
+      "PetseN RESIST + 12%",
+      "10% BETTER CHANCE 0F GETTING MAGIc ITEMS",
+      "REPAIRS DURABILITY IN 20 SECeNDS",
+      "ShIFT Left CLICK Te UNEQUIP"
+     ],
+     "cleaned lines": [
+      "STE RM BLAZER",
+      "DEMENHIDE BEETS",
+      "DEFENSE: 50",
+      "DURABILITY: 9 OF 12",
+      "REQUIRED STRENGTH: 20",
+      "REQURED LEVEL: 24",
+      "12% CHANCE TE CAST LEVEL 4 CHARGED BELT WHEN STRUCK",
+      "+40% ENHANCED DEFENSE",
+      "LGHTNING RESIST +6%",
+      "PETSEN RESIST +12%",
+      "10% BETTER CHANCE OF GETTING MAGIC ITEMS",
+      "REPAIRS DURABILITY IN 20 SECENDS",
+      "SHIFT LEFT CLICK TE UNEQUIP"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0136_set_gloves_inventory.png": {
+  "split": "test",
+  "seconds": 0.39694210002198815,
+  "tooltips": [
+   {
+    "name": "Sander's Taboo",
+    "base": "Heavy Gloves",
+    "bbox": [
+     1560,
+     154,
+     2213,
+     758
+    ],
+    "name_bbox": [
+     1765,
+     165,
+     2007,
+     193
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 29",
+      "bbox": [
+       1797,
+       229,
+       1979,
+       259
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 12 OF 14",
+      "bbox": [
+       1731,
+       261,
+       2043,
+       291
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED LEVEL: 28",
+      "bbox": [
+       1738,
+       293,
+       2039,
+       324
+      ]
+     },
+     {
+      "template": "%+d%% Increased Attack Speed",
+      "values": [
+       "+20"
+      ],
+      "text": "+20% INCREASED ATTACK SPEED",
+      "bbox": [
+       1651,
+       325,
+       2123,
+       353
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "ADOS 9 -1 PEISE N DAMAGE OVER 3 SECANDS",
+      "bbox": [
+       1571,
+       357,
+       2205,
+       385
+      ]
+     },
+     {
+      "template": "%+d Defense",
+      "values": [
+       "+24"
+      ],
+      "text": "+24 DEFENSE",
+      "bbox": [
+       1793,
+       389,
+       1981,
+       420
+      ]
+     },
+     {
+      "template": "%+d to Life",
+      "values": [
+       "+40"
+      ],
+      "text": "+40 TE LIFE",
+      "bbox": [
+       1795,
+       421,
+       1979,
+       452
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SANDER'S FELLY",
+      "bbox": [
+       1770,
+       484,
+       2003,
+       516
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SANDER'S SUPERSTITION",
+      "bbox": [
+       1715,
+       517,
+       2059,
+       545
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SANDER'S TAB 00",
+      "bbox": [
+       1764,
+       548,
+       2007,
+       580
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SANDER'S RIPRAP",
+      "bbox": [
+       1764,
+       580,
+       2011,
+       612
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SANDER'S PARAGO N",
+      "bbox": [
+       1749,
+       613,
+       2023,
+       641
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SAIFT LEFT CLICK TE EQUIP",
+      "bbox": [
+       1669,
+       658,
+       2105,
+       690
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL LEFT CLICK TE DRE P",
+      "bbox": [
+       1683,
+       691,
+       2093,
+       719
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HELD SHIFT TE CEMPARE",
+      "bbox": [
+       1707,
+       722,
+       2066,
+       751
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "SANDER's TABe 0",
+      "HEAvY GLeVEs",
+      "DEFENSE: 29",
+      "DURABILITY: 12 0F 14",
+      "REQUIRED LEVEL: 28",
+      "+20% INcREASED ATTAcK SPEED",
+      "ADos 9 -   I PeIse N DAMAGE 0VER 3 SECANDS",
+      "+24 DEFENSE",
+      "+40 Te LIFE",
+      "SANDER's FeLLY",
+      "SANDER's SUPERSTITION",
+      "SANDER's TAB 0 0",
+      "SANDER'S RIPRAP",
+      "SANDER's PARAGO N",
+      "SAIFT LEFT CLICK Te EQUIP",
+      "CTRL Left CLICK Te DRe P",
+      "HeLD SHIFT Te CemPARE"
+     ],
+     "cleaned lines": [
+      "SANDER'S TABE 0",
+      "HEAVY GLEVES",
+      "DEFENSE: 29",
+      "DURABILITY: 12 OF 14",
+      "REQUIRED LEVEL: 28",
+      "+20% INCREASED ATTACK SPEED",
+      "ADOS 9 -1 PEISE N DAMAGE OVER 3 SECANDS",
+      "+24 DEFENSE",
+      "+40 TE LIFE",
+      "SANDER'S FELLY",
+      "SANDER'S SUPERSTITION",
+      "SANDER'S TAB 00",
+      "SANDER'S RIPRAP",
+      "SANDER'S PARAGO N",
+      "SAIFT LEFT CLICK TE EQUIP",
+      "CTRL LEFT CLICK TE DRE P",
+      "HELD SHIFT TE CEMPARE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0140_crafted_gloves_stash.png": {
+  "split": "test",
+  "seconds": 0.4811221999116242,
+  "tooltips": [
+   {
+    "name": "Soul Hold",
+    "base": "Gauntlets",
+    "bbox": [
+     180,
+     502,
+     1058,
+     1042
+    ],
+    "name_bbox": [
+     534,
+     511,
+     698,
+     544
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 23",
+      "bbox": [
+       527,
+       578,
+       709,
+       608
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 12 OF 24",
+      "bbox": [
+       460,
+       609,
+       776,
+       639
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 60",
+      "bbox": [
+       435,
+       641,
+       800,
+       672
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 41",
+      "bbox": [
+       471,
+       674,
+       764,
+       704
+      ]
+     },
+     {
+      "template": "%d%% Chance to cast level %d %s when struck",
+      "values": [
+       "14",
+       "5",
+       "CHARGED BELT"
+      ],
+      "text": "14% CHANCE TE CAST LEVEL 5 CHARGED BELT WHEN STRUCK",
+      "bbox": [
+       186,
+       705,
+       1050,
+       733
+      ]
+     },
+     {
+      "template": "%+d to Attack Rating",
+      "values": [
+       "416"
+      ],
+      "text": "416 TE ATTACK RATING",
+      "bbox": [
+       448,
+       737,
+       788,
+       766
+      ]
+     },
+     {
+      "template": "%+d%% Enhanced Defense",
+      "values": [
+       "+46"
+      ],
+      "text": "+46% ENHANCED DEFENSE",
+      "bbox": [
+       430,
+       769,
+       808,
+       797
+      ]
+     },
+     {
+      "template": "Cold Resist %+d%%",
+      "values": [
+       "+6"
+      ],
+      "text": "CELD RESIST +6%",
+      "bbox": [
+       488,
+       799,
+       746,
+       832
+      ]
+     },
+     {
+      "template": "Damage Reduced by %d",
+      "values": [
+       "4"
+      ],
+      "text": "DAMAGE REDUCED BY 4",
+      "bbox": [
+       449,
+       832,
+       786,
+       864
+      ]
+     },
+     {
+      "template": "Magic Damage Reduced by %d",
+      "values": [
+       "2"
+      ],
+      "text": "MAGLC DAMAGE REDUCED BY 2",
+      "bbox": [
+       400,
+       865,
+       838,
+       893
+      ]
+     },
+     {
+      "template": "Poison Length Reduced by %d%%",
+      "values": [
+       "25"
+      ],
+      "text": "PESEN LENGTH REDUCED BY 25%",
+      "bbox": [
+       375,
+       897,
+       860,
+       925
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SAIFT LEFT CLICK TE EQUIP",
+      "bbox": [
+       402,
+       943,
+       836,
+       976
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL LEFT CLICK TE MEVE TE INVENTORY",
+      "bbox": [
+       298,
+       975,
+       936,
+       1003
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HELD SAIFT TE CEMPARE",
+      "bbox": [
+       438,
+       1007,
+       797,
+       1035
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "SeuL HeLD",
+      "GAUNTLETS",
+      "DEFENSE: 23",
+      "DURABILITY: 12 0F 24",
+      "REQURED STRENGTH: 60",
+      "REQURED LEVEL: 41",
+      "14% CHANCE Te CAST LEVEL 5 CHARGED BeLt WHEN STRUCK",
+      "416 Te ATTACK RATING",
+      "+46% ENHANCED DEFENSE",
+      "CeLD RESIST + 6 %",
+      "DAMAGE REDUCED BY 4",
+      "MAGlc DAMAGE REDUCED BY 2",
+      "PeseN LENGth REDUCED BY 2 5 %",
+      "SAIFT LEFt CLICK Te EQUIP",
+      "CTRL LeFt CLICK Te Meve Te INVENTORY",
+      "HeLD SAIFT Te CemPARE"
+     ],
+     "cleaned lines": [
+      "SEUL HELD",
+      "GAUNTLETS",
+      "DEFENSE: 23",
+      "DURABILITY: 12 OF 24",
+      "REQURED STRENGTH: 60",
+      "REQURED LEVEL: 41",
+      "14% CHANCE TE CAST LEVEL 5 CHARGED BELT WHEN STRUCK",
+      "416 TE ATTACK RATING",
+      "+46% ENHANCED DEFENSE",
+      "CELD RESIST +6%",
+      "DAMAGE REDUCED BY 4",
+      "MAGLC DAMAGE REDUCED BY 2",
+      "PESEN LENGTH REDUCED BY 25%",
+      "SAIFT LEFT CLICK TE EQUIP",
+      "CTRL LEFT CLICK TE MEVE TE INVENTORY",
+      "HELD SAIFT TE CEMPARE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0143_misc_stash.png": {
+  "split": "test",
+  "seconds": 0.2639717999845743,
+  "tooltips": [
+   {
+    "name": null,
+    "base": null,
+    "bbox": [
+     392,
+     210,
+     1236,
+     334
+    ],
+    "name_bbox": [
+     392,
+     210,
+     1236,
+     334
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "BUL-KATHOS NGHTMARE",
+      "bbox": [
+       630,
+       219,
+       994,
+       250
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + SHIFT + LEFT CLICK TO MEVE TE HE RADRIC CUB E",
+      "bbox": [
+       399,
+       265,
+       1226,
+       296
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + LEFT CLICK TO MEVE TE INVENTO RY",
+      "bbox": [
+       495,
+       297,
+       1132,
+       330
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "BUL-KATHOs NGHTMARE",
+      "CTRL + SHIFT + LEFt CLICK T0 MevE Te He RADRIC CUB E",
+      "CTRL + LEft CLICK T0 MevE Te INVENTO RY"
+     ],
+     "cleaned lines": [
+      "BUL-KATHOS NGHTMARE",
+      "CTRL + SHIFT + LEFT CLICK TO MEVE TE HE RADRIC CUB E",
+      "CTRL + LEFT CLICK TO MEVE TE INVENTO RY"
+     ]
+    },
+    "rejected": true
+   }
+  ]
+ },
+ "0146_unique_boots_equipped.png": {
+  "split": "test",
+  "seconds": 0.26953930011950433,
+  "tooltips": [
+   {
+    "name": "Treads of Cthon",
+    "base": "Chain Boots",
+    "bbox": [
+     1909,
+     154,
+     2404,
+     601
+    ],
+    "name_bbox": [
+     2026,
+     164,
+     2288,
+     197
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 25",
+      "bbox": [
+       2063,
+       229,
+       2248,
+       260
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 8 OF 16",
+      "bbox": [
+       2007,
+       261,
+       2306,
+       291
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED STRENGTH: 30",
+      "bbox": [
+       1973,
+       293,
+       2338,
+       324
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 15",
+      "bbox": [
+       2008,
+       325,
+       2302,
+       355
+      ]
+     },
+     {
+      "template": "%+d%% Faster Run/Walk",
+      "values": [
+       "+30"
+      ],
+      "text": "+30% FASTER RUN/WALK",
+      "bbox": [
+       1972,
+       357,
+       2342,
+       385
+      ]
+     },
+     {
+      "template": "%+d%% Enhanced Defense",
+      "values": [
+       "+36"
+      ],
+      "text": "+36% ENHANCED DEFENSE",
+      "bbox": [
+       1966,
+       389,
+       2344,
+       420
+      ]
+     },
+     {
+      "template": "%+d Defense",
+      "values": [
+       "+12"
+      ],
+      "text": "+12 DEFENSE",
+      "bbox": [
+       2062,
+       421,
+       2248,
+       452
+      ]
+     },
+     {
+      "template": "%+d Defense vs. Missile",
+      "values": [
+       "+50"
+      ],
+      "text": "+50 DEFENSE VS. MSSILE",
+      "bbox": [
+       1971,
+       451,
+       2339,
+       487
+      ]
+     },
+     {
+      "template": "%+d to Life",
+      "values": [
+       "+10"
+      ],
+      "text": "+10 TE LIFE",
+      "bbox": [
+       2064,
+       485,
+       2246,
+       513
+      ]
+     },
+     {
+      "template": "%d%% Slower Stamina Drain",
+      "values": [
+       "50"
+      ],
+      "text": "50% SLEWER STAMINA DRAIN",
+      "bbox": [
+       1938,
+       517,
+       2372,
+       547
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHIFT LEFT CLICK TE UNEQUIP",
+      "bbox": [
+       1916,
+       562,
+       2394,
+       594
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "TREADS 0F CTHe N",
+      "CHAIN Beets",
+      "DEFENSE: 25",
+      "DURABILITY: 8 0F 16",
+      "REQUIRED STRENGTH: 30",
+      "REQURED LEVEL: 15",
+      "+30% FASTER RuN/WALK",
+      "+36% ENHANCED DEFENSE",
+      "+12 DEFENSE",
+      "+50 DEFENSE vs. MsSILE",
+      "+10 Te LIfE",
+      "5 0% SLewER STAMINA DRAIN",
+      "SHIFT LeFt CLICK Te UNEQUIP"
+     ],
+     "cleaned lines": [
+      "TREADS OF CTHE N",
+      "CHAIN BEETS",
+      "DEFENSE: 25",
+      "DURABILITY: 8 OF 16",
+      "REQUIRED STRENGTH: 30",
+      "REQURED LEVEL: 15",
+      "+30% FASTER RUN/WALK",
+      "+36% ENHANCED DEFENSE",
+      "+12 DEFENSE",
+      "+50 DEFENSE VS. MSSILE",
+      "+10 TE LIFE",
+      "50% SLEWER STAMINA DRAIN",
+      "SHIFT LEFT CLICK TE UNEQUIP"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0150_runeword_weapon_stash.png": {
+  "split": "test",
+  "seconds": 0.5457732998766005,
+  "tooltips": [
+   {
+    "name": "Malice",
+    "base": null,
+    "bbox": [
+     524,
+     552,
+     1181,
+     1282
+    ],
+    "name_bbox": [
+     800,
+     559,
+     907,
+     591
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "TTHELETH",
+      "bbox": [
+       781,
+       626,
+       925,
+       652
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "ONE HAND DAMAGE: 1 TE 40",
+      "bbox": [
+       641,
+       655,
+       1067,
+       688
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 22 OF 30",
+      "bbox": [
+       691,
+       686,
+       1015,
+       718
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED DEXTERITY: 35",
+      "bbox": [
+       668,
+       720,
+       1037,
+       751
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED STRENGTH: 40",
+      "bbox": [
+       676,
+       752,
+       1029,
+       783
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 15",
+      "bbox": [
+       704,
+       784,
+       1001,
+       815
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "MACE CLASS FAST ATTACK SPEED",
+      "bbox": [
+       605,
+       816,
+       1101,
+       844
+      ]
+     },
+     {
+      "template": "%+d%% Enhanced Damage",
+      "values": [
+       "+33"
+      ],
+      "text": "+33% ENHANCED DAMAGE",
+      "bbox": [
+       665,
+       847,
+       1039,
+       879
+      ]
+     },
+     {
+      "template": "%+d to Maximum Damage",
+      "values": [
+       "+9"
+      ],
+      "text": "+9 TE MAXIMUM DAMAGE",
+      "bbox": [
+       667,
+       880,
+       1039,
+       908
+      ]
+     },
+     {
+      "template": "-%d%% Target Defense",
+      "values": [
+       "25"
+      ],
+      "text": "25% TARGET DFENSE",
+      "bbox": [
+       701,
+       912,
+       1019,
+       943
+      ]
+     },
+     {
+      "template": "%+d to Attack Rating",
+      "values": [
+       "+53"
+      ],
+      "text": "+53 TE ATTACK RATING",
+      "bbox": [
+       683,
+       944,
+       1025,
+       973
+      ]
+     },
+     {
+      "template": "%+d%% Chance of Open Wounds",
+      "values": [
+       "+00"
+      ],
+      "text": "+00% CHANCE OF EPEN WEUNDS",
+      "bbox": [
+       599,
+       975,
+       1109,
+       1007
+      ]
+     },
+     {
+      "template": "Prevent Monster Heal",
+      "values": [],
+      "text": "PREVENT MENSTER HEAL",
+      "bbox": [
+       677,
+       1008,
+       1031,
+       1036
+      ]
+     },
+     {
+      "template": "%d to Monster Defense Per Hit",
+      "values": [
+       "-00"
+      ],
+      "text": "-00 TE MENSTER DEFENSE PER HIT",
+      "bbox": [
+       587,
+       1040,
+       1121,
+       1071
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DRAIN LIFE 5",
+      "bbox": [
+       748,
+       1073,
+       956,
+       1103
+      ]
+     },
+     {
+      "template": "%+d%% Damage to Undead",
+      "values": [
+       "+50"
+      ],
+      "text": "+50% DAMAGE TE UNDEAD",
+      "bbox": [
+       653,
+       1104,
+       1051,
+       1132
+      ]
+     },
+     {
+      "template": "Socketed (%d)",
+      "values": [
+       "3"
+      ],
+      "text": "SECKETED (3 )",
+      "bbox": [
+       751,
+       1136,
+       953,
+       1168
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SAIFT LEFT CLICK TE EQUIP",
+      "bbox": [
+       635,
+       1180,
+       1073,
+       1217
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL LEFT CLICK TE MEVE TE INVENTDRY",
+      "bbox": [
+       533,
+       1214,
+       1173,
+       1242
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HELD SHIFT TE CEMPARE",
+      "bbox": [
+       673,
+       1245,
+       1033,
+       1277
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "MALIC E",
+      "TTHELEth",
+      "0NE HAND DAMAGE: 1 Te 40",
+      "DuRABILITY: 22 0F 30",
+      "REQURED DEXTERITY: 35",
+      "REQUIRED STRENGTH: 4 0",
+      "REQURED LEvEL: 15",
+      "MAcE CLASS FAST ATTACK SPEED",
+      "+33% ENHANCED DAMAGE",
+      "+ 9 Te MAXIMUM DAMAGE",
+      "25 % TARGET DFENSE",
+      "+53 Te ATTACK RATING",
+      "+00% CHANCE 0F ePEN WeuNDS",
+      "PREVENT MeNSTER HEAL",
+      "-00 Te MeNSTER DEFENSE PER Hit",
+      "DRAIN LIFE 5",
+      "+50% DAMAGE Te UNDEAD",
+      "SecKETED (3 )",
+      "SAIFT Left CLICK Te EQUIP",
+      "CTRL LeFt CLICK Te Meve Te INVENTDRY",
+      "HeLD SHIFT Te CemPARE"
+     ],
+     "cleaned lines": [
+      "MALIC E",
+      "TTHELETH",
+      "ONE HAND DAMAGE: 1 TE 40",
+      "DURABILITY: 22 OF 30",
+      "REQURED DEXTERITY: 35",
+      "REQUIRED STRENGTH: 40",
+      "REQURED LEVEL: 15",
+      "MACE CLASS FAST ATTACK SPEED",
+      "+33% ENHANCED DAMAGE",
+      "+9 TE MAXIMUM DAMAGE",
+      "25% TARGET DFENSE",
+      "+53 TE ATTACK RATING",
+      "+00% CHANCE OF EPEN WEUNDS",
+      "PREVENT MENSTER HEAL",
+      "-00 TE MENSTER DEFENSE PER HIT",
+      "DRAIN LIFE 5",
+      "+50% DAMAGE TE UNDEAD",
+      "SECKETED (3 )",
+      "SAIFT LEFT CLICK TE EQUIP",
+      "CTRL LEFT CLICK TE MEVE TE INVENTDRY",
+      "HELD SHIFT TE CEMPARE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0151_unique_ethereal_weapon_cube.png": {
+  "split": "test",
+  "seconds": 0.7579191999975592,
+  "tooltips": [
+   {
+    "name": "Arm of King Leoric",
+    "base": "Tomb Wand",
+    "bbox": [
+     160,
+     584,
+     1022,
+     1296
+    ],
+    "name_bbox": [
+     438,
+     590,
+     744,
+     623
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "ONE-HAND DAMAGE: 15 TE 33",
+      "bbox": [
+       374,
+       655,
+       812,
+       688
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 8 OF 8",
+      "bbox": [
+       447,
+       687,
+       732,
+       720
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 15",
+      "bbox": [
+       413,
+       719,
+       766,
+       752
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED LEVEL: 36",
+      "bbox": [
+       441,
+       752,
+       742,
+       783
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "STAFF CLASS VERY FAST ATTACK SPEED",
+      "bbox": [
+       292,
+       783,
+       884,
+       815
+      ]
+     },
+     {
+      "template": "%d%% Chance to cast level %d %s when struck",
+      "values": [
+       "5",
+       "10",
+       "BENE SPIRIT"
+      ],
+      "text": "5% CHANCE TE CAST LEVEL 10 BENE SPIRIT WHEN STRUCK",
+      "bbox": [
+       172,
+       815,
+       1008,
+       847
+      ]
+     },
+     {
+      "template": "%d%% Chance to cast level %d %s when struck",
+      "values": [
+       "10",
+       "2",
+       "BENE PRISO N"
+      ],
+      "text": "10% CHANCE TE CAST LEVEL 2 BENE PRISO N WHEN STRUCK",
+      "bbox": [
+       168,
+       848,
+       1014,
+       878
+      ]
+     },
+     {
+      "template": "%+d to Summoning Skills (Necromancer Only)",
+      "values": [
+       "+2"
+      ],
+      "text": "+2 TE SUMME NING SKILLS (NECREMANCER BNLY )",
+      "bbox": [
+       232,
+       879,
+       946,
+       911
+      ]
+     },
+     {
+      "template": "%+d to Poison and Bone Skills (Necromancer Only)",
+      "values": [
+       "+2"
+      ],
+      "text": "+2 TE PESE N AND BENE SKILLS (NECREMANCER ONLY )",
+      "bbox": [
+       190,
+       911,
+       988,
+       943
+      ]
+     },
+     {
+      "template": "%+d%% Faster Cast Rate",
+      "values": [
+       "+0"
+      ],
+      "text": "+0% FASTER CAST RATE",
+      "bbox": [
+       408,
+       943,
+       770,
+       973
+      ]
+     },
+     {
+      "template": "%+d to %s",
+      "values": [
+       "+2",
+       "RAISE SKELETAL MAGE (NECREMANCER ONLY )"
+      ],
+      "text": "+2 TE RAISE SKELETAL MAGE (NECREMANCER ONLY )",
+      "bbox": [
+       212,
+       975,
+       966,
+       1008
+      ]
+     },
+     {
+      "template": "%+d to Curses (Necromancer Only)",
+      "values": [
+       "+2"
+      ],
+      "text": "+2 TE TERRER (NECRE MANCER ONLY )",
+      "bbox": [
+       316,
+       1008,
+       862,
+       1036
+      ]
+     },
+     {
+      "template": "%+d to Curses (Necromancer Only)",
+      "values": [
+       "+3"
+      ],
+      "text": "+3 TE RAISE SKELETE N (NECREMANCER ONLY )",
+      "bbox": [
+       254,
+       1040,
+       924,
+       1068
+      ]
+     },
+     {
+      "template": "%+d to %s",
+      "values": [
+       "+3",
+       "SKELETEN MASTERY (NECREMANCER ONLY )"
+      ],
+      "text": "+3 TE SKELETEN MASTERY (NECREMANCER ONLY )",
+      "bbox": [
+       232,
+       1072,
+       948,
+       1100
+      ]
+     },
+     {
+      "template": "%+d to %s",
+      "values": [
+       "+112",
+       "MANA (BASED ON CHARACTER LEVEL)"
+      ],
+      "text": "+112 TE MANA (BASED ON CHARACTER LEVEL)",
+      "bbox": [
+       260,
+       1104,
+       918,
+       1132
+      ]
+     },
+     {
+      "template": "%+d%% Damage to Undead",
+      "values": [
+       "+50"
+      ],
+      "text": "+50% DAMAGE TE UNDEAD",
+      "bbox": [
+       390,
+       1136,
+       788,
+       1164
+      ]
+     },
+     {
+      "template": "Ethereal (Cannot be Repaired)",
+      "values": [],
+      "text": "ETHEREAL (CANNET BE REPAIRED )",
+      "bbox": [
+       344,
+       1166,
+       834,
+       1198
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHIFT LEFT CLICK TO EQUIP",
+      "bbox": [
+       372,
+       1212,
+       809,
+       1248
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL LEFT CLICK TE MEVE",
+      "bbox": [
+       382,
+       1246,
+       798,
+       1274
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "ARM 0F KING LEeRIC",
+      "Te mB WAND",
+      "0NE-HAND DAMAGE: 15 Te 33",
+      "DURABILITY: 8 0F 8",
+      "REQURED STRENGTH: 15",
+      "REQUIRED LEvEL: 36",
+      "STAFF CLASS VERY FAST ATTAcK SPEED",
+      "5 % CHANCE Te CAST LEVEL I0 BeNE SPIRIT WHEN STRUCK",
+      "I0% CHANCE Te CAST LEVEL 2 BeNE PRISO N WHEN STRUCK",
+      "+2 Te SUmme NING SKILLS (NEcReMANCER BNLY )",
+      "+2 Te Pese N AND BeNE SKILLS (NEcReMANCER 0NLY )",
+      "+0% FASTER CAST RATE",
+      "+2 Te RAISE SKELETAL MAGE (NEcRemANCER 0NLY )",
+      "+2 Te TERReR (NEcRe MANCER 0NLY )",
+      "+3 Te RAISE SKELETe N (NEcReMANCER 0NLY )",
+      "+3 Te SKELETeN MASTERY (NEcRemANCER 0NLY )",
+      "+112 Te MANA (BASED 0N CHARACTER LEVEL)",
+      "+50% DAMAGE Te UNDEAD",
+      "ETHEREAL (CANNeT BE REPAIRED )",
+      "ShIFT LeFt CLICK To EQUIP",
+      "CTRL Left CLIcK Te Meve"
+     ],
+     "cleaned lines": [
+      "ARM OF KING LEERIC",
+      "TE MB WAND",
+      "ONE-HAND DAMAGE: 15 TE 33",
+      "DURABILITY: 8 OF 8",
+      "REQURED STRENGTH: 15",
+      "REQUIRED LEVEL: 36",
+      "STAFF CLASS VERY FAST ATTACK SPEED",
+      "5% CHANCE TE CAST LEVEL 10 BENE SPIRIT WHEN STRUCK",
+      "10% CHANCE TE CAST LEVEL 2 BENE PRISO N WHEN STRUCK",
+      "+2 TE SUMME NING SKILLS (NECREMANCER BNLY )",
+      "+2 TE PESE N AND BENE SKILLS (NECREMANCER ONLY )",
+      "+0% FASTER CAST RATE",
+      "+2 TE RAISE SKELETAL MAGE (NECREMANCER ONLY )",
+      "+2 TE TERRER (NECRE MANCER ONLY )",
+      "+3 TE RAISE SKELETE N (NECREMANCER ONLY )",
+      "+3 TE SKELETEN MASTERY (NECREMANCER ONLY )",
+      "+112 TE MANA (BASED ON CHARACTER LEVEL)",
+      "+50% DAMAGE TE UNDEAD",
+      "ETHEREAL (CANNET BE REPAIRED )",
+      "SHIFT LEFT CLICK TO EQUIP",
+      "CTRL LEFT CLICK TE MEVE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0152_runeword_ethereal_weapon_mercenary.png": {
+  "split": "test",
+  "seconds": 0.5599672999233007,
+  "tooltips": [
+   {
+    "name": "Insight",
+    "base": null,
+    "bbox": [
+     158,
+     584,
+     888,
+     1325
+    ],
+    "name_bbox": [
+     468,
+     594,
+     580,
+     620
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "RALTIR TALSO L'",
+      "bbox": [
+       416,
+       656,
+       640,
+       684
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "TWE-HAND DAMAGE: 106 TE 208",
+      "bbox": [
+       280,
+       687,
+       774,
+       719
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 33 OF 33",
+      "bbox": [
+       363,
+       718,
+       684,
+       751
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 52",
+      "bbox": [
+       345,
+       752,
+       702,
+       783
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 27",
+      "bbox": [
+       375,
+       784,
+       674,
+       815
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "PELEARM CLASS NE RMAL ATTACK SPEED",
+      "bbox": [
+       224,
+       816,
+       824,
+       844
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "LEVEL 17 MEDTATIE N AURA WHEN EQUPPED",
+      "bbox": [
+       194,
+       846,
+       854,
+       879
+      ]
+     },
+     {
+      "template": "%+d%% Faster Cast Rate",
+      "values": [
+       "+35"
+      ],
+      "text": "+35% FASTER CAST RATE",
+      "bbox": [
+       344,
+       880,
+       704,
+       909
+      ]
+     },
+     {
+      "template": "%+d%% Enhanced Damage",
+      "values": [
+       "260"
+      ],
+      "text": "260% ENHANCED DAMAGE",
+      "bbox": [
+       342,
+       912,
+       724,
+       942
+      ]
+     },
+     {
+      "template": "%+d to Minimum Damage",
+      "values": [
+       "+9"
+      ],
+      "text": "+9 TE INIMUM DAMAGE",
+      "bbox": [
+       340,
+       944,
+       708,
+       972
+      ]
+     },
+     {
+      "template": "%d%% Bonus to Attack Rating",
+      "values": [
+       "250"
+      ],
+      "text": "250% BENUS TE ATTACK RATING",
+      "bbox": [
+       284,
+       976,
+       764,
+       1004
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "ADDS 5-30 FIRE DAMAGE",
+      "bbox": [
+       344,
+       1008,
+       706,
+       1038
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "+75 PESE N DAMAGE OVER 5 SECANDS",
+      "bbox": [
+       254,
+       1040,
+       796,
+       1068
+      ]
+     },
+     {
+      "template": "%+d to %s",
+      "values": [
+       "+6",
+       "CRITICAL STRIKE"
+      ],
+      "text": "+6 TE CRITICAL STRIKE",
+      "bbox": [
+       356,
+       1072,
+       692,
+       1100
+      ]
+     },
+     {
+      "template": "%+d to all Attributes",
+      "values": [
+       "+5"
+      ],
+      "text": "+5 TE ALL ATTRIBUTES",
+      "bbox": [
+       362,
+       1104,
+       690,
+       1132
+      ]
+     },
+     {
+      "template": "%+d to Mana after each Kill",
+      "values": [
+       "+2"
+      ],
+      "text": "+2 TE MANA AFTER EACH KILL",
+      "bbox": [
+       308,
+       1136,
+       744,
+       1166
+      ]
+     },
+     {
+      "template": "%d%% Better Chance of Getting Magic Items",
+      "values": [
+       "23"
+      ],
+      "text": "23% BETTER CHANCE OF GETTING MAGIC ITEMS",
+      "bbox": [
+       182,
+       1167,
+       868,
+       1196
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "ETHEREAL (CANNET BE REPAIRED ) , SECKETED (4 )",
+      "bbox": [
+       166,
+       1198,
+       880,
+       1230
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL LEFT CLICK TE UNEQUIP",
+      "bbox": [
+       292,
+       1245,
+       758,
+       1277
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "INSIGAT",
+      "RALTIR TALS0 L'",
+      "Twe-HAND DAMAGE: 106 Te 208",
+      "DuRABILITY: 33 0F 33",
+      "REQURED STRENGTH: 52",
+      "REQURED LEvEL: 27",
+      "PeLEARM CLASS Ne RMAL ATTACK SPEED",
+      "LEVEL 17 MEDTATIe N AuRA WHEN EQUPPED",
+      "+35% FASTER CAST RATE",
+      "260% ENHANCED DAMAGE",
+      "+9 Te INIMUM DAMAGE",
+      "25 0% BeNus Te ATTACK RATING",
+      "ADDs 5-30 FIRE DAMAGE",
+      "+75 PeSe N DAMAGE 0VER 5 SECANDS",
+      "+6 Te CRITICAL STRIKE",
+      "+5 Te ALL ATTRIBUTES",
+      "+2 Te MANA AFTER EACH KILL",
+      "23% BETTER CHANCE 0F GETTING MAGIc ITEMS",
+      "ETHEREAL (CANNeT BE REPAIRED ) , SecKETED (4 )",
+      "CTRL Left CLICK Te UNEQUIP"
+     ],
+     "cleaned lines": [
+      "INSIGAT",
+      "RALTIR TALSO L'",
+      "TWE-HAND DAMAGE: 106 TE 208",
+      "DURABILITY: 33 OF 33",
+      "REQURED STRENGTH: 52",
+      "REQURED LEVEL: 27",
+      "PELEARM CLASS NE RMAL ATTACK SPEED",
+      "LEVEL 17 MEDTATIE N AURA WHEN EQUPPED",
+      "+35% FASTER CAST RATE",
+      "260% ENHANCED DAMAGE",
+      "+9 TE INIMUM DAMAGE",
+      "250% BENUS TE ATTACK RATING",
+      "ADDS 5-30 FIRE DAMAGE",
+      "+75 PESE N DAMAGE OVER 5 SECANDS",
+      "+6 TE CRITICAL STRIKE",
+      "+5 TE ALL ATTRIBUTES",
+      "+2 TE MANA AFTER EACH KILL",
+      "23% BETTER CHANCE OF GETTING MAGIC ITEMS",
+      "ETHEREAL (CANNET BE REPAIRED ) , SECKETED (4 )",
+      "CTRL LEFT CLICK TE UNEQUIP"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0153_rare_ethereal_chest_stash.png": {
+  "split": "test",
+  "seconds": 0.32339769997633994,
+  "tooltips": [
+   {
+    "name": "Fang Gnash",
+    "base": "Leather Armor",
+    "bbox": [
+     466,
+     176,
+     1124,
+     620
+    ],
+    "name_bbox": [
+     705,
+     186,
+     885,
+     212
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 45",
+      "bbox": [
+       704,
+       249,
+       887,
+       282
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 13 OF 13",
+      "bbox": [
+       638,
+       280,
+       951,
+       311
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED STRENGTH: 5",
+      "bbox": [
+       624,
+       313,
+       963,
+       345
+      ]
+     },
+     {
+      "template": "%+d%% Enhanced Defense",
+      "values": [
+       "+82"
+      ],
+      "text": "+82% ENHANCED DEFENSE",
+      "bbox": [
+       607,
+       345,
+       985,
+       377
+      ]
+     },
+     {
+      "template": "%+d to Dexterity",
+      "values": [
+       "41"
+      ],
+      "text": "41 TE DEXTERITY",
+      "bbox": [
+       672,
+       377,
+       919,
+       409
+      ]
+     },
+     {
+      "template": "%+d to Life",
+      "values": [
+       "+4"
+      ],
+      "text": "+4 TE LIFE",
+      "bbox": [
+       715,
+       410,
+       875,
+       438
+      ]
+     },
+     {
+      "template": "Cold Resist %+d%%",
+      "values": [
+       "+31"
+      ],
+      "text": "CELD RESIST +31%",
+      "bbox": [
+       660,
+       441,
+       927,
+       471
+      ]
+     },
+     {
+      "template": "Ethereal (Cannot be Repaired)",
+      "values": [],
+      "text": "ETHEREAL (CANNPT BE REPAIRED )",
+      "bbox": [
+       549,
+       472,
+       1039,
+       502
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SAIFT LEFT CLICK T EQUIP",
+      "bbox": [
+       578,
+       519,
+       1013,
+       549
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL LEFT CLICK TE MEVE TO INVENTERY",
+      "bbox": [
+       475,
+       550,
+       1115,
+       583
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HELD SAIFT TE CEMPARE",
+      "bbox": [
+       614,
+       583,
+       975,
+       614
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "FANG GNASH",
+      "LEATHER ARMe R",
+      "DEFENSE: 45",
+      "DURABILITY: 13 0F 13",
+      "REQURED STRENGTH: 5",
+      "+ 82% ENHANCED DEFENSE",
+      "41 Te DEXTERITY",
+      "+4 Te LIfe",
+      "CeLD RESIST + 3 1 %",
+      "ETHEREAL (CANNPT BE REPAIRED )",
+      "SAIFT LEft CLICK T EQUIP",
+      "CTRL LEFt CLICK Te Meve To INVENTeRY",
+      "HeLD SAIFT Te CemPARE"
+     ],
+     "cleaned lines": [
+      "FANG GNASH",
+      "LEATHER ARME R",
+      "DEFENSE: 45",
+      "DURABILITY: 13 OF 13",
+      "REQURED STRENGTH: 5",
+      "+82% ENHANCED DEFENSE",
+      "41 TE DEXTERITY",
+      "+4 TE LIFE",
+      "CELD RESIST +31%",
+      "ETHEREAL (CANNPT BE REPAIRED )",
+      "SAIFT LEFT CLICK T EQUIP",
+      "CTRL LEFT CLICK TE MEVE TO INVENTERY",
+      "HELD SAIFT TE CEMPARE"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0156_rune_inventory.png": {
+  "split": "test",
+  "seconds": 0.4280470998492092,
+  "tooltips": [
+   {
+    "name": "Jah Rune",
+    "base": null,
+    "bbox": [
+     1378,
+     561,
+     1984,
+     909
+    ],
+    "name_bbox": [
+     1610,
+     572,
+     1751,
+     600
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "CAN BE INSERTE D INTE SOCKETED ITEMS",
+      "bbox": [
+       1390,
+       602,
+       1974,
+       634
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "WEAPO NS: IGN E RE TARGET'S DEFENSE",
+      "bbox": [
+       1414,
+       666,
+       1952,
+       698
+      ]
+     },
+     {
+      "template": "Increase Maximum Life %d%%",
+      "values": [
+       "5"
+      ],
+      "text": "ARME R: INCREASE MAXIMUM LIFE 5%",
+      "bbox": [
+       1410,
+       698,
+       1954,
+       729
+      ]
+     },
+     {
+      "template": "Increase Maximum Life %d%%",
+      "values": [
+       "5"
+      ],
+      "text": "HELMS: INCREASE MAXIMUM LIFE 5%",
+      "bbox": [
+       1414,
+       730,
+       1950,
+       761
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHIELDS: +50 TE LIFE",
+      "bbox": [
+       1520,
+       762,
+       1840,
+       794
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 65",
+      "bbox": [
+       1533,
+       827,
+       1830,
+       858
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + LEFT CLICK TE DRE P",
+      "bbox": [
+       1478,
+       873,
+       1887,
+       903
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "JAH RUNE",
+      "CAN BE INSERTE D INTe S0cKETED ITEMS",
+      "WEAPO NS: IGN e RE TARGET's DEFENSE",
+      "ARme R: INCREASE MAXIMUM LIFE 5 %",
+      "HeLms: INCREASE MAXIMUm LiFE 5 %",
+      "SHIELDS: +5 0 Te Life",
+      "REQURED LEVEL: 65",
+      "CTRL + LEft CLICK Te DRe P"
+     ],
+     "cleaned lines": [
+      "JAH RUNE",
+      "CAN BE INSERTE D INTE SOCKETED ITEMS",
+      "WEAPO NS: IGN E RE TARGET'S DEFENSE",
+      "ARME R: INCREASE MAXIMUM LIFE 5%",
+      "HELMS: INCREASE MAXIMUM LIFE 5%",
+      "SHIELDS: +50 TE LIFE",
+      "REQURED LEVEL: 65",
+      "CTRL + LEFT CLICK TE DRE P"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0157_rare_belt_stash.png": {
+  "split": "test",
+  "seconds": 0.3228948002215475,
+  "tooltips": [
+   {
+    "name": "Mesh Belt",
+    "base": "Mesh Belt",
+    "bbox": [
+     172,
+     156,
+     829,
+     420
+    ],
+    "name_bbox": [
+     425,
+     166,
+     581,
+     192
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "BELT SIZE: +12 SLETS",
+      "bbox": [
+       346,
+       196,
+       658,
+       224
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 16 OF (6",
+      "bbox": [
+       346,
+       227,
+       658,
+       260
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQUIRED STRENGTH: 58",
+      "bbox": [
+       324,
+       260,
+       680,
+       292
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "UNDENTIFIE D",
+      "bbox": [
+       400,
+       292,
+       603,
+       320
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + LEFT CLIC K TE ME VE TE INVENTD RY",
+      "bbox": [
+       182,
+       338,
+       822,
+       368
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "HE LP SHFT TE CE MPARE",
+      "bbox": [
+       320,
+       370,
+       681,
+       398
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "H: : '",
+      "bbox": [
+       255,
+       407,
+       292,
+       420
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "Mesh BeLT",
+      "BeLt SIZE: +12 SLets",
+      "DURABILITY: 16 0F (6",
+      "REQUIRED STRENGTH: 5 8",
+      "UNDENTIFIE D",
+      "CTRL + LEft CLIC K Te Me vE Te INVENTD RY",
+      "He Lp ShFT Te Ce mPARE",
+      "H: : '"
+     ],
+     "cleaned lines": [
+      "MESH BELT",
+      "BELT SIZE: +12 SLETS",
+      "DURABILITY: 16 OF (6",
+      "REQUIRED STRENGTH: 58",
+      "UNDENTIFIE D",
+      "CTRL + LEFT CLIC K TE ME VE TE INVENTD RY",
+      "HE LP SHFT TE CE MPARE",
+      "H: : '"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0158_magic_amulet_inventory.png": {
+  "split": "test",
+  "seconds": 0.14825850003398955,
+  "tooltips": [
+   {
+    "name": "Amulet",
+    "base": "Amulet",
+    "bbox": [
+     1820,
+     596,
+     2248,
+     733
+    ],
+    "name_bbox": [
+     2000,
+     622,
+     2093,
+     646
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "UNIDENTIFIED",
+      "bbox": [
+       1932,
+       650,
+       2138,
+       680
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "CTRL + LEFT CLICK TE DRE P",
+      "bbox": [
+       1830,
+       696,
+       2239,
+       726
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 2.0,
+     "raw OCR lines": [
+      "MULET",
+      "UNIDENTIFIED",
+      "CTRL + Left CLICK Te DRe P"
+     ],
+     "cleaned lines": [
+      "MULET",
+      "UNIDENTIFIED",
+      "CTRL + LEFT CLICK TE DRE P"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ },
+ "0159_crafted_belt_equipped.png": {
+  "split": "test",
+  "seconds": 0.25623800000175834,
+  "tooltips": [
+   {
+    "name": "Carrion Harness",
+    "base": "Light Belt",
+    "bbox": [
+     1664,
+     244,
+     2225,
+     658
+    ],
+    "name_bbox": [
+     1815,
+     253,
+     2075,
+     282
+    ],
+    "affixes": [
+     {
+      "template": null,
+      "values": [],
+      "text": "DEFENSE: 3",
+      "bbox": [
+       1860,
+       317,
+       2025,
+       350
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "BELT SIZE: +4 SLETS",
+      "bbox": [
+       1794,
+       348,
+       2093,
+       380
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "DURABILITY: 14 OF 14",
+      "bbox": [
+       1788,
+       380,
+       2099,
+       412
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "REQURED LEVEL: 10",
+      "bbox": [
+       1792,
+       413,
+       2095,
+       445
+      ]
+     },
+     {
+      "template": "%+d%% Faster Cast Rate",
+      "values": [
+       "10"
+      ],
+      "text": "10% FASTER CAST RATE",
+      "bbox": [
+       1781,
+       445,
+       2125,
+       474
+      ]
+     },
+     {
+      "template": "%+d to Life",
+      "values": [
+       "+60"
+      ],
+      "text": "+60 TE LIFE",
+      "bbox": [
+       1851,
+       477,
+       2036,
+       507
+      ]
+     },
+     {
+      "template": "%+d to Mana",
+      "values": [
+       "+20"
+      ],
+      "text": "+20 TE IANA",
+      "bbox": [
+       1841,
+       510,
+       2049,
+       536
+      ]
+     },
+     {
+      "template": "Regenerate Mana %d%%",
+      "values": [
+       "10"
+      ],
+      "text": "REGENERATE ANA 10%",
+      "bbox": [
+       1766,
+       541,
+       2121,
+       572
+      ]
+     },
+     {
+      "template": "Cold Resist %+d%%",
+      "values": [
+       "+30"
+      ],
+      "text": "CEL RESIST +30%",
+      "bbox": [
+       1802,
+       573,
+       2083,
+       603
+      ]
+     },
+     {
+      "template": null,
+      "values": [],
+      "text": "SHIFT LEFT CLICK TO UNEQUIP",
+      "bbox": [
+       1705,
+       616,
+       2184,
+       652
+      ]
+     }
+    ],
+    "debug": {
+     "upscale": 1.0,
+     "raw OCR lines": [
+      "CARRION HARNESS",
+      "Lght BELT",
+      "DEFENSE: 3",
+      "BELT SIzE: +4 SLets",
+      "DURABILITY: 14 0F 14",
+      "REQURED LEVEL: I0",
+      "I0% FASTER CAST RATE",
+      "+60 Te LIfe",
+      "+20 Te IANA",
+      "REGENERATE ANA I0%",
+      "CeL RESIST + 30%",
+      "SHIFT Left CLICK T0 UNEQUIP"
+     ],
+     "cleaned lines": [
+      "CARRION HARNESS",
+      "LGHT BELT",
+      "DEFENSE: 3",
+      "BELT SIZE: +4 SLETS",
+      "DURABILITY: 14 OF 14",
+      "REQURED LEVEL: 10",
+      "10% FASTER CAST RATE",
+      "+60 TE LIFE",
+      "+20 TE IANA",
+      "REGENERATE ANA 10%",
+      "CEL RESIST +30%",
+      "SHIFT LEFT CLICK TO UNEQUIP"
+     ]
+    },
+    "rejected": false
+   }
+  ]
+ }
+}

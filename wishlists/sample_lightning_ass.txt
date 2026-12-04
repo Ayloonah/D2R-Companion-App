@@ -1,0 +1,24 @@
+Gemmed Helm 18 def
+Death Hood Circlet 30 def 2 assa 30 frw 30 str 40 life 20@
+Trang-Oul's Claws Heavy Bracers 74 def
+Havoc Heart Amulet 2 assa 10 fcr 30 str 60 life 20 mana 10% mana reg 25 mf
+Call to Arms Berserker Axe 240% ed 6 battle command 6 battle orders 4 battle cry
+Viper Song Greater Claws
+Stone Wing Amulet 2 assa 5 fcr 30 str 60 life 20 mana 10% mana reg 20@
+Carrion Visor Circlet 30 def 2 assa 30 frw 20 fcr 40 life 20@
+Cunning Circlet of the Magus 30 def 3 traps 20 fcr 2 os
+Cunning Amulet of Luck 3 traps 35 mf
+Harlequin Crest Shako 141 def 1 os
+Crown of Ages Corona +150 def 30@ 15% dr 2 os
+Nagelring Ring 75 ar 30 mf
+Cunning Amulet of the Whale 3 traps 100 life
+Death Hood Circlet 30 def 2 assa 30 frw 20 fcr 40 life 20@
+Rockstopper Sallet 220% def 40 cr 40 lr 50 fr
+Skin of the Vipermagi Serpentskin Armor 35@ 13 mdr
+Natalya's Soul Mesh Boots 169 def +125 def 25 cr 25 lr
+Order Eye Amulet 2 assa 10 fcr 30 str 60 life 20 cr 60 lr 20 fr 20 pr
+Wizardspike Bone Knife
+Plague Greater Talons 17 aura 2 skills 335% ed 3 death sentry 3 lightning sentry 3 weapon block
+Amber Small Charm of Vita 20 life 11 lr
+Gemmed Monarch 148 def
+Hysteria Mage Plate 261 def 50 frw 20 ias

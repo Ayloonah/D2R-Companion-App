@@ -19,7 +19,7 @@ def main():
     # For every screenshot
     for screenshot in data:
 
-        # If it's in the test split, skip it
+        # If it's in the train split, skip it
         if screenshot["split"] == "train":
             continue
 

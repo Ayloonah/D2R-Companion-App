@@ -1,0 +1,20 @@
+Echoing Savage Helmet of the Whale 98 def 3 warcries 3 battle command 3 battle orders 3 leap 100 life
+Echoing Amulet of the Apprentice 3 warcries 10 fcr
+War Traveler Battle Boots 190% def 10 thorns 50 mf
+Arachnid Mesh Spiderweb Sash 120% def
+The Stone of Jordan Ring
+Magefist Light Gauntlets 30% def
+Annihilus Small Charm 20/20/10
+Chance Guards Chain Gloves 30% def 25 mf
+Goldwrap Battle Belt 92 def 60% def 50% gold
+Infernostride Demonhide Boots 150% def 45% gold
+Crown of Thieves Grand Crown 12 ll 200% def 100% gold
+Goldwrap Heavy Belt 60% def 80% gold
+Immortal King's Detail War Belt
+Credendum Mithril Coil 115 def
+Jewel
+Immortal King's Detail War Belt
+Trang-Oul's Girth Troll Belt 166 def +100 def 50 mana
+Telling of Beads Amulet 50 pr 10 thorns
+Oath Balrog Blade 340% ed 15 magic abs eth
+Unbending Will Phase Blade 30 ias 350% ed 10 ll

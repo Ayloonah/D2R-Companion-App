@@ -11,7 +11,7 @@ It is good to keep in mind that the scope of this companion app is to keep track
 - Any equippable equipment, such as helmets, chest pieces, gloves, boots, amulets, rings, belts, weapons, and ammunition
 - Charms, which are usually kept in a player's inventory
 - Jewels, which have random stat values
-  We will also make sure to track gems, runes, and other miscellaneous items, though for those, as their stats are predefined or irrelevant, only the item name will be considered.
+- We will also make sure to track gems, runes, and other miscellaneous items, though for those, as their stats are predefined or irrelevant, only the item name will be considered.
 
 The in-game screenshots were taken with these settings:
 
@@ -119,7 +119,7 @@ By this point, we considered our options and figured it would potentially be eas
 
 Before anything, we first decided to integrate a resizing step so that no matter the user's resolution, we would be looking at images of the same size. We settled on 1920x1080 as our resolution of choice. This also fixed the sizing issues with the nine slightly smaller screenshots.
 
-Then, so that we may more easily find the text in our screenshots, because it is one of the brightest elements, we started by reducing the number of channels from three to one, only keeping the highest of the three RGB values. This allowed us to better detect the blue colored text which might have gotten lost using grayscale. We set a threshold at 95 and also set out to dilate the letters with a kernel of size 25x3 so that lines of text turned into a blob. We found those blobs' contours and stored any that were of a height and width fitting a line of text (height between 10 and 25 pixels with width to height ratio of more than 4) into a list which we sorted by y value.
+Then, so that we may more easily find the text in our screenshots, because it is one of the brightest elements, we started by reducing the number of channels from three to one, only keeping the highest of the three RGB values. This allowed us to better detect the blue colored text which might have gotten lost using grayscale. We set a threshold at 95 and also set out to closed the letters with a 25x3 kernel so that lines of text turned into a blob. We found those blobs' contours and stored any that were of a height and width fitting a line of text (height between 10 and 25 pixels with width to height ratio of more than 4) into a list which we sorted by y value.
 
 We grouped these potential lines of text into groups based on their location on the screen. If a line was within 80 pixels of another in y and centered within 15 pixels of the same x of it, we determined it was part of the same tooltip and therefore grouped them together. With that done, we discarded any group with only a single line of text, added a 10 pixel padding all around, and were left with our potential tooltip locations.
 
@@ -219,7 +219,7 @@ All code in this step is our own.
 
 ## Tooltip Verification
 
-Once we have found the tooltips, we will then use OCR to look at their contents and decide whether or not it is a tooltip we care about. Initially, we were considering looking at what a tooltip contains to see if it was relevant to us, specifically looking for mentions of:
+With the found tooltips, we set out to use OCR to look at their contents and decide whether or not it is a tooltip we care about. Initially, we were considering looking at what a tooltip contains to see if it was relevant to us, specifically looking for mentions of:
 
 - Durability
 - Unidentified
@@ -227,20 +227,148 @@ Once we have found the tooltips, we will then use OCR to look at their contents 
 - Can be Inserted into Socketed Items
 - Keybind information, if the setting is enabled by the user
 
-To note, since keybind information is in all of the screenshots gathered in the scope of this project, we will not be able to test the verification without it, leaving us with a clear blind spot. If there is enough time, we will make sure to collect screenshots without the keybind information so as to test the program with those as well.
+To note, since keybind information is in all of the screenshots gathered in the scope of this project, we will not be able to test the verification without it, leaving us with a clear blind spot. There unfortunately was not enough time to collect screenshots without the keybind information to test the program with those as well.
 
-The issue with the above method is that the tooltip information varies heavily from an item to another, and therefore, there is a possibility that something is missed. We also considered using the rarity color as a tooltip indicator, but this would not be reliable as other unrelated tooltips also use them. We therefore surmised that the best way to proceed is to use the exact item names and affixes, ideally directly taken from the game itself.
+The issue with the above method is that the tooltip information varies heavily from an item to another, and therefore, there is a possibility that something is missed. We also considered using the rarity color as a tooltip indicator, but this would not be reliable as other unrelated tooltips also use them. We therefore surmised that the best way to proceed is to use the exact item names and affixes, ideally directly taken from the game itself. 
 
-## Game Data Extraction
+We were able to retrieve the required details from a local game installation using a tool named CascView. It let us access the information needed, which was stored in JSON and TSV files. Using a script we made in Python, we grabbed the information we needed from the files and reformatted it in three easier to read JSON files. Because the original game files belong to Blizzard, we have not included them in the repository, but the ones that we generated are included in the data folder.
 
-For the gathering of the needed data, we were able to retrieve it from a local game installation using a tool named CascView. It let us access the information needed, which was stored in JSON and TSV files. Using a script we made in Python, we grabbed the information we needed from the files and reformatted it in three easier to read JSON files.
+With that done, we started setting up OCR using the EasyOCR engine, with the first step being reading the text inside of the detected boxes. As we knew that some of the detected bounding boxes were narrower than the actual tooltip size, we added padding, starting with 200 pixels on each side, knowing that we may end up capturing unwanted data. As the text was not always properly grouped by line, we grouped pieces of text that belonged together with one another, and we printed out the results on a set of five tooltips to see what we had to work with.
 
-Because the original game files belong to Blizzard, we have not included them in the repository, but the ones that we generated are included in the data folder.
+At this point, we were having some issues, notably:
 
-In this step, Claude AI was used to help us find the best way to extract game data, and it assisted us with the coding of a script used in converting the game data into easier to read JSON files, programming three of its 12 functions. It also helped with debugging and confirmed that the generated data matches the screenshot annotations.
+- Letters were getting swapped for lookalike characters due to the game font confusing the engine. Here are some examples:
+  - The character O came back as either @, e, or 0
+  - The character I came back as T or /
+  - The character 1 came back as [ or /
+  - The character + often disappeared
+- Random spaces were added between characters, causing numbers and words to get split.
+- Upper and lower case characters were random.
+- The padding was grabbing neighboring tooltips, UI elements, and ground item labels.
 
-## Stat Template Matching
+The first thing we tested was to reduce the padding size and see if a lower value would allow for better results. While having a padding of 80 pixels or 150 pixels did allow for cleaner results, for some tooltips, it was not sufficient. We therefore decided to keep a 200-pixel padding and to weed out unnecessary text during the verification step.
 
-We then set up a template to regex converter so that OCR'd affix lines can be matched against the game's stat templates and their values extracted.
+To try and help read the text more accurately, we reduced the number of channels from three to one, only keeping the highest of the three RGB values, just like we did in the tooltip detection step. We also upscaled the cropped tooltip 2x to give EasyOCR more pixels to work with. We tried both fixed value and Otsu thresholding, and because EasyOCR's models were trained mostly on dark text on light backgrounds, we tested both with and without inverted pixel values. Finally, we tested with and without an allowed list of characters to avoid as many of the mismatches as possible.
 
-In this step, Claude AI explained regex so that we could properly understand how matcher.py, which it wrote, worked.
+Our findings from the testing were as follows:
+- Fixed value thresholding of 95, no inversion, no allowed list:
+  - Characters, and sometimes whole lines of text, went missing.
+  - Plus symbols showed up more often than before preprocessing.
+  - Some randomly added spacing was no longer an issue.
+  - Some of the text was more accurate.
+    - Example: FIRE RESIST 40% → +40%
+- Inverting the pixels:
+  - Some text came back, but so did some of the random spacing.
+  - The text shown was overall more accurate.
+- Switching to Otsu thresholding:
+  - The threshold picked by Otsu was between 92 and 115 for the sample images.
+  - Some of the background art was removed, allowing for more accurate readings.
+  - Thin letters started to disappear.
+- Removing inversion:
+  - The thin letters came back.
+  - There were more spaces showing up inside of short words.
+  - Some readings were not as accurate.
+    - Example: MANA → IIANA
+- Adding the allowed list:
+  - It allowed us to get rid of characters that never appear in tooltips, such as @ and [.
+  - The characters that were previously replaced by invalid characters were now either accurate or close.
+  - Some values were no longer read correctly.
+    - Example: +1 read as +0
+- Re-adding inversion:
+  - The text read was more accurate overall.
+  - Thin letters disappeared again.
+  - Some values completely disappeared.
+    - Example: +1 to Maximum Damage lost its value
+- Switching back to fixed thresholding:
+  - Thin letters and missing values came back.
+  - Background art came back as well, which messed with the accuracy.
+
+Based on the above, although the output was not perfect, because it works better on busy backgrounds which are common in the game, we decided to go with Otsu thresholding and an allowlist. It was still unclear whether inverting the pixel values was preferable, so we decided to test both on the full dataset. 
+
+After doing so, we could see that, when the pixels were not inverted:
+
+- More item names came back with a correct reading: 91 vs 88
+- More of the affixes were exact: 94 vs 81
+
+As using inverted pixels worsened performance, we decided not to apply the inversion.
+
+With this done, we needed to clean up the lines of text before we could try matching them. This included:
+
+- Uppercasing the text
+- Removing extra spaces
+- Fixing incorrect characters
+
+With this done, we then were ready to match each cleaned line to an item name or a template.
+
+In this step, Claude AI was used in the following ways:
+
+- It helped us find the best way to extract game data.
+- It assisted us with the coding of a script used in converting the game data into easier to read JSON files, programming three of its 12 functions.
+- It confirmed that the generated data matches the screenshot annotations.
+- It taught us about EasyOCR so that we could set up tooltip verification.
+- It helped compare the results during testing so we could more easily know which parameters performed better.
+- It handled all required regex expressions.
+- It moved the code from dataset_verification.py into verification.py for us while keeping our logic the same.
+- It helped with debugging.
+
+## Matching and UI
+
+As we were short on time, we were unable to write the code for this step ourselves. Claude AI handled the OCR text matching as well as the UI, for which we gave it the following instructions:
+
+- The user should be able to enter their affix and item preferences either manually or from a copy and paste from Maxroll.com, a website players use to know which equipment they should use. 
+  - When the affixes and item names are entered manually, they should autocomplete based on the data stored in our JSON files. 
+  - The user should be able to enter a minimum value for the given affix.
+  - The user should be able to edit imported data and remove entries if needed.
+  - The user should be able to import and export this data to a JSON file.
+- As we did not have time to implement a screen tracking feature, the user should instead be able to import a screenshot of the game.
+  - This should be possible either through a file picker, dragging and dropping the file, or pasting the screenshot.
+- An edited screenshot should be displayed with markers on the tooltips:
+  - ★ next to the name if it is an exact item the player wants
+  - Green dot next to an affix that meets the player's threshold, orange next to one that is below it
+- In debug mode, have a side panel display each tooltip's parsed name, base and affixes with their values.
+- OCR should be run in the background so the window does not freeze while EasyOCR works.
+
+With all this in mind, Claude AI added code for matching to verification.py, and it wrote matcher.py. It also produced pipeline.py, run_dataset.py, wishlist.py, and app.py.
+
+## Final Testing
+
+Before testing the newly made UI, we first ran run_dataset.py against the testing set. Doing so and having Claude AI analyze the data it returned showed us that:
+
+- 7.8% of the tooltips were discarded during verification
+- 14.9% of the item names were incorrect
+- 39.3% of the item bases were incorrect
+- 20.8% of the affix stats were not found
+- 26.8% of the affix values were not exact
+
+Claude AI set out to improve these values while we tested the UI. We imported a sample set of character items and affixes we wanted to look out for, and scanned game screenshots to see if we could match the text accordingly. We found the following issues, which we flagged to Claude AI:
+
+- Markers were showing in the incorrect location when there were more than one tooltip in the screenshot.
+- Misunderstanding values for the item from a template caused too many markers to be applied to it.
+- Skill names were being read incorrectly.
+- Split words were causing mismatches.
+
+After applying various fixes, such as only upscaling when the cropped tooltip is under 400 pixels tall and stopping the padding at neighboring tooltips, we ran run_dataset.py once more, this time against both the training and testing sets, and here are our final results:
+
+| Metric | Train | Test |
+|---|---|---|
+| Screenshots / annotated tooltips | 108 / 106 | 52 / 51 |
+| Tooltips detected (IoU ≥ 0.5) | 104/106 (98.1%) | 51/51 (100.0%) |
+| Tooltips kept after verification | 98/106 (92.5%) | 48/51 (94.1%) |
+| Real tooltips wrongly rejected | 6 | 3 |
+| Junk detections removed | 9/19 (47.4%) | 2/2 (100.0%) |
+| Junk kept on negative screenshots | 2 of 7 | 0 of 2 |
+| Precision before → after verification | 84.6% → 90.7% | 96.2% → 100.0% |
+| Item name correct | 92/98 (93.9%) | 45/48 (93.8%) |
+| Base correct | 56/62 (90.3%) | 24/29 (82.8%) |
+| Affixes scored (fit a template) | 375 of 400 | 174 of 185 |
+| Affix stat found | 363/375 (96.8%) | 163/174 (93.7%) |
+| Affix stat found with exact value | 337/375 (89.9%) | 150/174 (86.2%) |
+| Matched lines that are real stats | 363/399 (91.0%) | 163/190 (85.8%) |
+
+It is good to keep in mind that, because the fixes were made while looking at failures from both splits, the final test numbers are not a fully held-out evaluation.
+
+We would have loved to improve on these results further, but did not have time to conduct further testing. 
+
+## Conclusion
+
+What we wish we had realized from the start was that the tooltip's semi-transparency and the game's custom font would both heavily complicate the detection and verification processes. The project took a lot longer than expected to complete because of it, causing us to rely more on AI than we would have liked. Nonetheless, we are happy with the work overall, and we will keep working on this program to be able to release it to the playerbase. 

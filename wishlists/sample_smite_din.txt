@@ -1,0 +1,34 @@
+Ancients' Pledge Targe 18 def 45@
+Vortex Shield 505 def 45@ 4 os ebug
+Battle Staff of Teleportation 52 charges
+Battle Staff
+Skull Spur Greaves 15 def 30 frw 10 fhr
+Beast Song Wand 2 nec 105 charges repl eth
+Faith Grand Matron Bow 15 aura 2 skills 3 bow sk 15% ed 3 ar
+Death's Guard Sash
+Rainbow Facet Jewel light die -5/+5
+Death's Hand Leather Gloves 3 def
+Shadow Stalker Heavy Boots 6 def 30 frw 10 fhr 9 dex 40 cr 40 lr 40 fr
+Skull Mark Amulet 2 pala 10% block 20 dex 60 life 20@ 4 dr 2 mdr
+Doom Clasp Heavy Belt 5% lvl 4 frost nova on get hit 7 thorns 10% dtm
+Storm Eye Ring 6 ml 3 ll 5 str 15 dex 60 life 11@
+Skull Band Ring 6 ml 15 dex 40 life 11 cr 41 lr 11 fr 11 pr
+Hailstone Cowl Diadem 60 def 2 pala 30 frw 20 dex 40 life 20@
+The Centurion Hard Leather Armor 54 def
+Darkglow Ring Mail 100% def
+Laying of Hands Bramble Mitts 87 def
+Grief Crystal Sword 31 ias 400 dmg 25% psn pierce 15 laek
+Gemmed Crystal Sword
+Gemmed Great Helm 35 def 1 os
+Gemmed Gothic Plate 135 def
+Gemmed Targe 12 def 65% ed 121 ar 3 os
+Crystal Sword 6 os
+Phase Blade
+Andariel's Visage Demonhead 10 ll 150% def 30 str eth
+Death Berserker Axe 400% ed 3 ar eth
+Kingslayer Phase Blade 285% ed 3 ar
+Last Wish Berserker Axe 375% ed 50% cb
+Last Wish Phase Blade 375% ed 50% cb
+Death's Guard Demonhide Sash 54 def
+Wisdom Mask 27 def 25% ar 8 ml
+Gemmed Mask 27 def
